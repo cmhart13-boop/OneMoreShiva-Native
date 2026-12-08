@@ -1,34 +1,378 @@
 {
-  "captured_at": "2026-12-07T08:07:11.646296+00:00",
+  "captured_at": "2026-12-08T01:58:43.575632+00:00",
   "source_ok": true,
   "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/news?limit=100",
   "articles": [
     {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T07:46:19Z",
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-08T01:14:59Z",
+      "headline": "Swagu's 'Super Catch' sends fan to the Super Bowl",
+      "description": "Swagu's 'Super Catch' sends fan to the Super Bowl",
+      "url": "https://www.espn.com/video/clip/_/id/50717933/swagu-super-catch-sends-fan-super-bowl",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/ss_20261207_195706093_3781608/ss_20261207_195706093_3781608.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-08T00:22:58Z",
+      "headline": "Remembering LeSean McCoy's epic 2013 Snow Bowl performance",
+      "description": "On December 8, 2013, LeSean McCoy set a franchise record with 217 yards in the Eagles' incredible 34-20 win over the Lions.",
+      "url": "https://www.espn.com/video/clip/_/id/50717757/remembering-lesean-mccoy-epic-2013-snow-bowl-performance",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_LESEAN_MCCOY_SC4U_OTD/dm_261207_LESEAN_MCCOY_SC4U_OTD.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-08T00:05:15Z",
+      "headline": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+      "description": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-08T00:21:47Z",
+      "headline": "49ers' C.J. West expected to miss 3-4 weeks after tests show MCL injury",
+      "description": "C.J. West will be out three to four weeks because of an MCL injury, 49ers coach Kyle Shanahan said.",
+      "url": "https://www.espn.com/nfl/story/_/id/50717487/49ers-cj-west-likely-3-4-weeks-mcl-injury",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1757040_600x600_1-1.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T23:17:21Z",
+      "headline": "Bears coach Ben Johnson unconcerned about Caleb Williams' finger injury",
+      "description": "Caleb Williams played through the injury on his right hand in Sunday's win against the Jaguars but had his lowest completion percentage of the season.",
+      "url": "https://www.espn.com/nfl/story/_/id/50717005/bears-johnson-unconcerned-caleb-williams-finger-injury",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756758_600x400_3-2.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T22:32:10Z",
+      "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+      "description": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
+      "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas",
+      "image": "https://a.espncdn.com/photo/2026/1202/r1754515_944x531_16-9.png"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T23:16:01Z",
+      "headline": "Testing shows Eagles QB Jalen Hurts' blood clots have decreased, agent says",
+      "description": "Eagles quarterback Jalen Hurts is making positive progress in his recovery from blood clots, his agent said Monday.",
+      "url": "https://www.espn.com/nfl/story/_/id/50716959/agent-eagles-jalen-hurts-making-positive-progress-recovery",
+      "image": "https://a.espncdn.com/photo/2026/1020/r1733590_1296x729_16-9.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T20:49:53Z",
+      "headline": "Commanders' Dan Quinn: QB Jayden Daniels' MRI on ankle comes back clean",
+      "description": "The MRI on Commanders QB Jayden Daniels' injured ankle came back clean, and the plan is for him to practice this week and prepare to play vs. the Texans.",
+      "url": "https://www.espn.com/nfl/story/_/id/50716323/commanders-qb-daniels-mri-ankle-comes-back-clean",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756420_1296x729_16-9.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T19:43:13Z",
+      "headline": "Justin Tucker likely to remain Chiefs' kicker, Andy Reid says",
+      "description": "Chiefs coach Andy Reid said Monday \"there's a good chance\" kicker Justin Tucker will continue to handle the kicking duties for Sunday's game against the Bengals.",
+      "url": "https://www.espn.com/nfl/story/_/id/50715994/justin-tucker-likely-remain-chiefs-kicker-andy-reid-says",
+      "image": "https://a.espncdn.com/photo/2026/1204/r1755402_600x400_3-2.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T20:06:05Z",
+      "headline": "Lions OT Sewell (knee) has 'chance' to return in 6 weeks; RB Gibbs (ankle) 'sore'",
+      "description": "Lions left tackle Penei Sewell (knee) has a \"chance\" to return in six weeks while running back Jahmyr Gibbs is \"sore,\" coach Dan Campbell said Monday.",
+      "url": "https://www.espn.com/nfl/story/_/id/50715988/lions-ot-sewell-knee-chance-return-six-weeks",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756959_1296x729_16-9.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T19:23:20Z",
+      "headline": "Yates: Odunze has emerged as one of the better big play threats in the NFL",
+      "description": "Yates: Odunze has emerged as one of the better big play threats in the NFL",
+      "url": "https://www.espn.com/video/clip/_/id/50715762/odunze-emerged-one-better-big-play-threats-nfl",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/ss_20261207_135331725_3781192850/ss_20261207_135331725_3781192850.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T19:24:48Z",
+      "headline": "What does Isaiah Likely's nice game vs. the 49ers mean for his fantasy status?",
+      "description": "What does Isaiah Likely's nice game vs. the 49ers mean for his fantasy status?",
+      "url": "https://www.espn.com/video/clip/_/id/50715748/what-does-isaiah-likely-nice-game-vs-49ers-mean-fantasy-status",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/ss_20261207_135325892_3781191862/ss_20261207_135325892_3781191862.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T19:20:03Z",
+      "headline": "Is Shedeur Sanders a viable fantasy option in the coming weeks?",
+      "description": "Is Shedeur Sanders a viable fantasy option in the coming weeks?",
+      "url": "https://www.espn.com/video/clip/_/id/50715747/is-shedeur-sanders-viable-fantasy-option-coming-weeks",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/ss_20261207_135319297_3781190844/ss_20261207_135319297_3781190844.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T19:00:25Z",
+      "headline": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
+      "description": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
+      "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
+      "image": "https://a.espncdn.com/photo/2026/1102/sports_betting_scandal_v2_1296x729.png"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T18:47:03Z",
+      "headline": "Is Bill Belichick returning to the NFL a possibility?",
+      "description": "Is Bill Belichick returning to the NFL a possibility?",
+      "url": "https://www.espn.com/video/clip/_/id/50715610/is-bill-belichick-returning-nfl-possibility",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/ss_20261207_133532524_3781091/ss_20261207_133532524_3781091.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T18:15:55Z",
+      "headline": "Rams' McVay expects Garrett to play against 49ers despite hamstring injury",
+      "description": "Rams outside linebacker Myles Garrett (hamstring) is expected to play on Sunday against the San Francisco 49ers, coach Sean McVay said.",
+      "url": "https://www.espn.com/nfl/story/_/id/50715337/rams-sean-mcvay-expects-myles-garrett-play-vs-49ers",
+      "image": "https://a.espncdn.com/photo/2026/1204/r1755670_1296x729_16-9.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T18:36:34Z",
+      "headline": "Falcons rule out Michael Penix Jr. (shoulder) for Week 14",
+      "description": "Quarterback Michael Penix Jr. has been ruled out for the Falcons' Week 14 game at Cleveland because of an injury to his throwing shoulder.",
+      "url": "https://www.espn.com/nfl/story/_/id/50715286/falcons-rule-michael-penix-jr-shoulder-week-14",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756917_1296x729_16-9.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T17:58:28Z",
+      "headline": "Bo Nix flies in Broncos linemen's youth coaches for Sunday's win",
+      "description": "The linemen believed they were being interviewed for the team's website -- but their QB was finding out which coach meant the most to them.",
+      "url": "https://www.espn.com/nfl/story/_/id/50714953/bo-nix-denver-broncos-linemen-youth-coaches",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756904_1296x729_16-9.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T18:37:39Z",
+      "headline": "Darius Butler shocked at how things played out with Mike McDaniel as Chargers OC",
+      "description": "Darius Butler shocked at how things played out with Mike McDaniel as Chargers OC",
+      "url": "https://www.espn.com/video/clip/_/id/50715134/darius-butler-shocked-how-things-played-mike-mcdaniel-chargers-oc",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/ss_20261207_123802424_3781053/ss_20261207_123802424_3781053.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-08T00:02:32Z",
+      "headline": "Woeful Chargers fire OC Mike McDaniel amid first season with team",
+      "description": "The Chargers have fired offensive coordinator Mike McDaniel, the team announced Monday.",
+      "url": "https://www.espn.com/nfl/story/_/id/50714954/woeful-chargers-fire-oc-mike-mcdaniel",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756900_1184x789_3-2.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T17:13:02Z",
+      "headline": "Stephen A. goes at Michael Irvin over his Malik Nabers take",
+      "description": "Stephen A. goes at Michael Irvin over his Malik Nabers take",
+      "url": "https://www.espn.com/video/clip/_/id/50714888/stephen-goes-michael-irvin-malik-nabers-take",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/ss_20261207_120051851_3781018/ss_20261207_120051851_3781018.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T17:09:01Z",
+      "headline": "Are the Jaguars crumbling? Why the next three weeks could be critical",
+      "description": "Jacksonville still has a strong lead in the AFC South, but poor play and tough opponents ahead complicate things for the injured squad.",
+      "url": "https://www.espn.com/nfl/story/_/id/50711708/jacksonville-jaguars-playoffs-afc-south-lead-week-13",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756754_608x342_16-9.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T16:30:44Z",
+      "headline": "Why Michael Irvin is giving Justin Jefferson 'all the credit in the world'",
+      "description": "Why Michael Irvin is giving Justin Jefferson 'all the credit in the world'",
+      "url": "https://www.espn.com/video/clip/_/id/50714648/why-michael-irvin-giving-justin-jefferson-all-credit-world",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/ss_20261207_111448630_3780985/ss_20261207_111448630_3780985.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T22:20:00Z",
+      "headline": "RB J.K. Dobbins signs one-year deal with Jaguars",
+      "description": "The Jaguars signed running back J.K. Dobbins to a one-year contract.",
+      "url": "https://www.espn.com/nfl/story/_/id/50714612/agents-rb-jk-dobbins-signing-one-year-deal-jaguars",
+      "image": "https://a.espncdn.com/photo/2026/1124/r1750794_1296x729_16-9.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T16:38:22Z",
+      "headline": "Fantasy football pickups: Get some RB insurance? Can you trust Sanders, Bryant?",
+      "description": "Eric Karabell lists the top available players worth adding for the week ahead.",
+      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWaiverWirePickUp-50713346/fantasy-football-waivers-free-agent-pickups-nfl-week-14",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756858_576x324_16-9.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T16:53:39Z",
+      "headline": "How active NFL players continue to redefine all-time sack list",
+      "description": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
+      "image": "https://a.espncdn.com/photo/2026/0928/nfl_data_viz_von_miller_cr_608x342.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T15:58:05Z",
+      "headline": "Dan Orlovsky stunned by Stephen A.'s Bills take",
+      "description": "Dan Orlovsky stunned by Stephen A.'s Bills take",
+      "url": "https://www.espn.com/video/clip/_/id/50714542/dan-orlovsky-stunned-stephen-bills-take",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/ss_20261207_105016014_3780977/ss_20261207_105016014_3780977.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T15:36:42Z",
+      "headline": "Stephen A. full of praise for Shedeur Sanders, Todd Monken",
+      "description": "Stephen A. full of praise for Shedeur Sanders, Todd Monken",
+      "url": "https://www.espn.com/video/clip/_/id/50714410/stephen-full-praise-shedeur-sanders-todd-monken",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/ss_20261207_102719838_3780968/ss_20261207_102719838_3780968.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T16:45:58Z",
+      "headline": "Fantasy football buzz: Who got the ball on Sunday?",
+      "description": "Which players saw more opportunities in Week 13 and which running backs and receivers have momentum?",
+      "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756870_1296x729_16-9.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T14:53:31Z",
+      "headline": "Early bets for Week 14: Will Bengals rebound? Losing streak for Bills?",
+      "description": "Which Week 14 lines offered immediate value once odds came out? Here are two games we're jumping on now.",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709186/nfl-week-14-betting-odds-props-early-picks-predictions",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756663_608x342_16-9.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T15:41:40Z",
+      "headline": "Domonique Foxworth: Bengals' foundation is fragile",
+      "description": "Domonique Foxworth: Bengals' foundation is fragile",
+      "url": "https://www.espn.com/video/clip/_/id/50714066/bengals-foundation-fragile",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/ss_20261207_094757503_3780953/ss_20261207_094757503_3780953.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T15:43:30Z",
+      "headline": "What separates Brock Purdy from the other NFL MVP candidates?",
+      "description": "What separates Brock Purdy from the other NFL MVP candidates?",
+      "url": "https://www.espn.com/video/clip/_/id/50713982/what-separates-brock-purdy-other-nfl-mvp-candidates",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/ss_20261207_093043267_3780949/ss_20261207_093043267_3780949.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T14:45:51Z",
+      "headline": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+      "description": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756653_608x342_16-9.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T15:44:19Z",
+      "headline": "Is the Bills defense a liability?",
+      "description": "Is the Bills defense a liability?",
+      "url": "https://www.espn.com/video/clip/_/id/50713963/is-bills-defense-liability",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/ss_20261207_092557217_3780946/ss_20261207_092557217_3780946.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T15:45:24Z",
+      "headline": "Can Mason Rudolph lead the Steelers to the playoffs?",
+      "description": "Can Mason Rudolph lead the Steelers to the playoffs?",
+      "url": "https://www.espn.com/video/clip/_/id/50713699/can-mason-rudolph-lead-steelers-playoffs",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/ss_20261207_084321685_3780933/ss_20261207_084321685_3780933.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T16:27:39Z",
+      "headline": "Week 13 losses for AFC 1-seed contenders: What now for Bills, Bengals, Jaguars?",
+      "description": "Were flaws exposed for Jacksonville, Buffalo and Cincinnati in their Week 13 losses? What now for all three teams in a tight race for the AFC's top seed?",
+      "url": "https://www.espn.com/nfl/story/_/id/50704266/week-13-afc-top-seed-race-bills-bengals-jaguars-losses",
+      "image": "https://a.espncdn.com/photo/2026/1206/barnwell-wk13-16x9.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T14:20:11Z",
+      "headline": "Cowboys-Seahawks betting preview: Analysis and the best props to play",
+      "description": "Odds, analysis and recommended plays to help you bet Monday night's Cowboys-Seahawks game.",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50673105/nfl-week-13-odds-cowboys-seahawks-betting-preview-props",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756687_608x342_16-9.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T15:53:24Z",
+      "headline": "2027 NFL draft questions: What to know on top prospects, QBs, risers, early picks",
+      "description": "Could Jeremiah Smith go No. 1? How many QBs will go on Day 1? Which NFL teams need defense? And who could rise at the combine? Let's answer big draft questions.",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/50670168/2027-nfl-draft-questions-top-prospects-qb-risers-picks",
+      "image": "https://a.espncdn.com/photo/2026/0424/260430_nfl_jordan-reid-mock-draft_16x9_608x342.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T16:16:45Z",
+      "headline": "What makes Seahawks star Jaxon Smith-Njigba the best receiver in the NFL?",
+      "description": "JSN is on pace to break the NFL receiving yards record. His teammates, opponents and coaches told us what makes him so dominant.",
+      "url": "https://www.espn.com/nfl/story/_/id/50695748/seattle-seahawks-makes-jaxon-smith-njigba-good",
+      "image": "https://a.espncdn.com/photo/2026/1206/nfl_what_makes_jaxon_so_good_new_16x9_608x342.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T17:49:15Z",
+      "headline": "2027 NFL draft order projections for Round 1, chances for top pick after Week 13",
+      "description": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 13.",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+      "image": "https://a.espncdn.com/photo/2026/0601/r1666608_608x342_16-9.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T11:00:03Z",
+      "headline": "How Cowboys' CeeDee Lamb 'upped the ante' to stay healthy",
+      "description": "Lamb doesn't like needles but has leaned into acupuncture as part of a weeklong process to be at his peak.",
+      "url": "https://www.espn.com/nfl/story/_/id/50702167/dallas-cowboys-ceedee-lamb-acupuncture-staying-healthy",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756296_608x342_16-9.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T12:09:21Z",
+      "headline": "QB Tommy DeVito stepped up when the Patriots needed him most: Can it continue?",
+      "description": "New England's playoff chances jumped after a win over Buffalo on Sunday. Can DeVito and the Patriots keep it rolling versus the Vikings on Thursday?",
+      "url": "https://www.espn.com/nfl/story/_/id/50711260/patriots-bills-tommy-devito-qb-week-13-win-stats",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756735_608x342_16-9.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T13:33:02Z",
+      "headline": "2026 NFL playoff picture: Chances to make it, risers and fallers after Week 13",
+      "description": "With one game left in Week 13, we're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
+      "url": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
+      "image": "https://a.espncdn.com/photo/2026/0806/nfl_probs_v1_1296x729.jpg"
+    },
+    {
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T13:16:26Z",
       "headline": "Texans preach accountability after loss to Steelers further sinks playoff hopes",
       "description": "Texans coach DeMeco Ryans said he doesn't regret having All-Pro defensive end Will Anderson drop into coverage on a pivotal third down in Houston's 13-10 loss to Pittsburgh on Sunday night -- a defeat that all but evaporated the Texans' playoff chances.",
       "url": "https://www.espn.com/nfl/story/_/id/50712092/texans-preach-accountability-late-game-defeat-steelers-sinks-playoff-hopes",
       "image": "https://a.espncdn.com/photo/2026/1207/r1756765_600x400_3-2.jpg"
     },
     {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T07:58:13Z",
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T13:17:20Z",
       "headline": "Dominant defense fuels Steelers to second straight win, AFC North lead",
       "description": "Behind a dominant effort from their defense, the Steelers gutted out a rainy, muddy 13-10 win against the Texans on Sunday night to reclaim the top spot in the AFC North.",
       "url": "https://www.espn.com/nfl/story/_/id/50711979/defense-fuels-steelers-win-vs-texans-afc-north-lead",
       "image": "https://a.espncdn.com/photo/2026/1207/r1756761_600x400_3-2.jpg"
     },
     {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T05:42:45Z",
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
+      "published": "2026-12-07T16:58:30Z",
       "headline": "NFL Week 13: Big takeaways, questions and fantasy spin from Sunday's games",
       "description": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 13.",
       "url": "https://www.espn.com/nfl/story/_/id/50703785/week-13-sunday-games-takeaways-questions-2026",
       "image": "https://a.espncdn.com/photo/2026/1207/r1756635_608x342_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
       "published": "2026-12-07T05:10:43Z",
       "headline": "Steelers poke fun at Texans after SNF win to headline NFL Week 13 trolls",
       "description": "NFL teams remained petty in Week 13, led by posts from the Pittsburgh Steelers aimed at the Houston Texans.",
@@ -36,7 +380,7 @@
       "image": "https://a.espncdn.com/photo/2026/1207/r1756738_608x342_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
       "published": "2026-12-07T04:34:01Z",
       "headline": "Week 13 NFL highlights: Best plays, moments, touchdowns, more",
       "description": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
@@ -44,7 +388,7 @@
       "image": "https://a.espncdn.com/photo/2026/1206/r1756462_608x342_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
       "published": "2026-12-07T05:40:38Z",
       "headline": "Rudolph leads Steelers to another win as Boswell hits last-second FG to beat Texans 13-10",
       "description": "\u2014 The Pittsburgh Steelers weren't seeking revenge against Houston on Sunday night, but validation.",
@@ -52,356 +396,12 @@
       "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873107.png?templateId=espn.applewatch.awayhome.1"
     },
     {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
+      "captured_at": "2026-12-08T01:58:43.575632+00:00",
       "published": "2026-12-07T05:05:52Z",
       "headline": "Steelers now in first in AFC North after topping Texans, who suffer crucial loss",
       "description": "The Steelers were able to gut out a low-scoring win over the Texans, whose playoff hopes took a major hit.",
       "url": "https://www.espn.com/nfl/story/_/id/50706690/steelers-beat-texans-fourth-quarter-afc-playoff-race",
       "image": "https://a.espncdn.com/photo/2026/1207/r1756677_608x342_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T04:22:02Z",
-      "headline": "Steelers kick walk-off field goal, beat Texans to improve to 8-4",
-      "description": "Steelers kick walk-off field goal, beat Texans to improve to 8-4",
-      "url": "https://www.espn.com/video/clip/_/id/50711191/steelers-kick-walk-field-goal-beat-texans-improve-8-4",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/6a240dde-f546-4095-8faf-dd9ad589d588/6a240dde-f546-4095-8faf-dd9ad589d588.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T03:53:13Z",
-      "headline": "Vikings WR Justin Jefferson delivers vintage performance vs. Panthers",
-      "description": "Minnesota receiver Justin Jefferson was relieved after producing his best game in years in the Vikings' victory over the Panthers on Sunday.",
-      "url": "https://www.espn.com/nfl/story/_/id/50710839/vikings-justin-jefferson-vintage-performance-panthers",
-      "image": "https://a.espncdn.com/photo/2026/1207/r1756682_600x600_1-1.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T03:23:03Z",
-      "headline": "Bills WR Keon Coleman inactive for loss to Patriots for 'disciplinary' reason",
-      "description": "Buffalo Bills coach Joe Brady says it was a \"disciplinary\" decision that led to Keon Coleman not being active for the Bills' 26-24 loss to the New England Patriots on Sunday, but neither the coach nor the veteran wide receiver was willing to expound.",
-      "url": "https://www.espn.com/nfl/story/_/id/50710706/keon-coleman-inactive-disciplinary-reason-bills-lose",
-      "image": "https://a.espncdn.com/photo/2026/1207/r1756713_600x600_1-1.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T03:30:08Z",
-      "headline": "Bills' Joe Brady: No regrets not trying go-ahead field goal against Patriots",
-      "description": "Joe Brady stood by his decision to try a fourth-and-goal sneak with Josh Allen rather than a field goal in the closing minutes Sunday with Buffalo down by just two points.",
-      "url": "https://www.espn.com/nfl/story/_/id/50710552/bills-joe-brady-stands-late-decisions-patriots",
-      "image": "https://a.espncdn.com/photo/2026/1207/r1756695_600x600_1-1.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T07:49:35Z",
-      "headline": "Broncos honor Cain in emotional win over Dolphins: 'Still looking over us'",
-      "description": "A franchise's grief was on display Sunday as the Denver Broncos played their first game since defensive line coach Jamar Cain died this past Monday.",
-      "url": "https://www.espn.com/soccer/story/_/id/50710228/broncos-honor-jamar-cain-emotional-win-dolphins",
-      "image": "https://a.espncdn.com/photo/2026/1207/r1756701_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T05:26:24Z",
-      "headline": "Steelers RB Rico Dowdle exits with concussion vs. Texans",
-      "description": "Steelers RB Rico Dowdle exited because of a concussion after taking a hard hit from Texans defensive back Jalen Pitre in the first quarter of Sunday night's win.",
-      "url": "https://www.espn.com/nfl/story/_/id/50710493/steelers-rb-rico-dowdle-ruled-concussion-vs-texans",
-      "image": "https://a.espncdn.com/photo/2026/1207/r1756705_600x400_3-2.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T03:09:00Z",
-      "headline": "Cardinals pull off comeback vs. Eagles in QB Kedon Slovis' first career start",
-      "description": "After going through two other quarterbacks since their last win in Week 8, the Cardinals pulled off a 39-38 comeback win over the Eagles on Sunday with Kedon Slovis, their fifth QB of the season, making his first career start.",
-      "url": "https://www.espn.com/nfl/story/_/id/50710491/cardinals-pull-comeback-vs-eagles-qb-kedon-slovis-first-career-start",
-      "image": "https://a.espncdn.com/photo/2026/1207/r1756704_600x400_3-2.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T02:45:00Z",
-      "headline": "Fantasy winners and losers: Jefferson, Tate, Odunze shine; Gibbs injury scare",
-      "description": "Justin Jefferson, Carnell Tate and Rome Odunze propelled fantasy teams in Week 13, and Joe Burrow led the biggest disappointments.",
-      "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50707586/nfl-week-13-fantasy-football-winners-losers-injuries-rankings-more",
-      "image": "https://a.espncdn.com/photo/2026/1207/r1756661_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T01:20:41Z",
-      "headline": "Bears find way to 'crack the code' in seventh straight win",
-      "description": "The Bears had four takeaways and didn't turn the ball over in beating a solid Jaguars team.",
-      "url": "https://www.espn.com/nfl/story/_/id/50709168/bears-defense-ben-johnson-caleb-williams",
-      "image": "https://a.espncdn.com/photo/2026/1207/r1756643_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T02:43:46Z",
-      "headline": "Judging overreactions to NFL Week 13: Shedeur Sanders, Jayden Daniels, more",
-      "description": "Should Sanders have been starting the whole time? Is the Bills' hold on the AFC's No. 1 seed in real danger? We're overreacting to Week 13.",
-      "url": "https://www.espn.com/nfl/story/_/id/50703991/week-13-overreactions-2026-graziano-sanders-daniels-bills",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756576_608x342_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T02:40:32Z",
-      "headline": "Vikings jump-start their offense behind Justin Jefferson's 219 yards, cruise past the Panthers 30-17",
-      "description": "\u2014 The Minnesota Vikings have spent the better part of two years trying to reestablish a productive offense, raising plenty of skepticism about whether they're good enough to go anywhere in the...",
-      "url": "http://www.espn.com/nfl/recap?gameId=401873106",
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873106.png?templateId=espn.applewatch.awayhome.1"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T01:01:28Z",
-      "headline": "Carolina Panthers vs. Minnesota Vikings: Game Highlight",
-      "description": "Carolina Panthers vs. Minnesota Vikings: Game Highlight",
-      "url": "https://www.espn.com/video/clip/_/id/50709503/game-highlight",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/7994f0d1-f579-4549-8930-d6ccce6de34e/7994f0d1-f579-4549-8930-d6ccce6de34e.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T06:43:58Z",
-      "headline": "Fantasy football buzz: Leading scorers for Week 13 through SNF",
-      "description": "A look at Week 13's leading fantasy scorers through \"Sunday Night Football.\"",
-      "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756517_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T00:57:03Z",
-      "headline": "Packers' Watson, Golden hit 1,000 yards on Love's big passes",
-      "description": "Green Bay hadn't had a pair of receivers top 1,000 yards since Jordy Nelson and Randall Cobb in 2014.",
-      "url": "https://www.espn.com/nfl/story/_/id/50709059/packers-love-watson-golden-explosives-1000-yards",
-      "image": "https://a.espncdn.com/photo/2026/1207/r1756641_608x342_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T01:53:32Z",
-      "headline": "DeVito throws 2 TD passes, Patriots stuff Allen at goal line to preserve 26-24 win over Bills",
-      "description": "\u2014 With the Patriots clinging to a two-point lead and their defense staring at Bills quarterback Josh Allen as he lined up less than a yard from the goal line, linebacker Christian Elliss knew what was coming.",
-      "url": "http://www.espn.com/nfl/recap?gameId=401873105",
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873105.png?templateId=espn.applewatch.awayhome.1"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T01:39:16Z",
-      "headline": "Packers fans swarm Superdome as Saints' woes worsen in latest loss",
-      "description": "Some Saints fans sold their tickets to Sunday's home game, others took out an ad and even bought billboard space to try to get the attention of Gayle Benson.",
-      "url": "https://www.espn.com/nfl/story/_/id/50709411/saints-fan-frustration-boils-loss-packers",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756630_600x600_1-1.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T00:44:42Z",
-      "headline": "Why you can rest easy starting Jordan Love in fantasy",
-      "description": "Why you can rest easy starting Jordan Love in fantasy",
-      "url": "https://www.espn.com/video/clip/_/id/50709387/why-rest-easy-starting-jordan-love-fantasy",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_fantasy_Jordan_Love/dm_261206_fantasy_Jordan_Love.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T00:42:38Z",
-      "headline": "Tracking Jaguars CB/WR Travis Hunter's 2026 season: Snaps on offense, defense",
-      "description": "Every week, we will look at how many snaps the two-way corner/receiver plays on offense and defense. Is there a trend in his usage?",
-      "url": "https://www.espn.com/nfl/story/_/id/50043976/jacksonville-jaguars-travis-hunter-stats-snaps-tracker",
-      "image": "https://a.espncdn.com/photo/2026/1130/r1753346_608x342_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T00:40:46Z",
-      "headline": "Tommy DeVito, Patriots stun Bills 26-24",
-      "description": "Tommy DeVito, Patriots stun Bills 26-24",
-      "url": "https://www.espn.com/video/clip/_/id/50709363/tommy-devito-patriots-stun-bills-26-24",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/060c2c46-692b-4b03-93cd-c9145de23fe5/060c2c46-692b-4b03-93cd-c9145de23fe5.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T00:39:11Z",
-      "headline": "Miami Dolphins vs. Denver Broncos: Game Highlights",
-      "description": "Miami Dolphins vs. Denver Broncos: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50709265/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/2ae3559b-2a9c-453a-a8cd-c6ed8bacf949/2ae3559b-2a9c-453a-a8cd-c6ed8bacf949.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T00:44:10Z",
-      "headline": "Why Isaiah Likely should remain locked in as your fantasy TE",
-      "description": "Why Isaiah Likely should remain locked in as your fantasy TE",
-      "url": "https://www.espn.com/video/clip/_/id/50709259/why-isaiah-likely-remain-locked-your-fantasy-te",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_fantasy_Isaiah_Likely/dm_261206_fantasy_Isaiah_Likely.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T01:42:33Z",
-      "headline": "Wilson picks off 2 passes in 4th quarter, Cardinals stun Eagles 39-38",
-      "description": "\u2014 First-year coach Mike LaFleur is like many of his NFL counterparts in that he implores his players to quickly forget about wins or losses, asking them to live in the future instead of the past.",
-      "url": "http://www.espn.com/nfl/recap?gameId=401873104",
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873104.png?templateId=espn.applewatch.awayhome.1"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T01:01:41Z",
-      "headline": "Cardinals win 39-38 thriller over the Eagles",
-      "description": "Cardinals win 39-38 thriller over the Eagles",
-      "url": "https://www.espn.com/video/clip/_/id/50709229/cardinals-win-39-38-thriller-eagles",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/20b2212f19f046b0868b6f67667f49301201/20b2212f19f046b0868b6f67667f49301201.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T00:43:19Z",
-      "headline": "Is Rome Odunze's fantasy breakout sustainable in the coming weeks?",
-      "description": "Is Rome Odunze's fantasy breakout sustainable in the coming weeks?",
-      "url": "https://www.espn.com/video/clip/_/id/50709225/is-rome-odunze-fantasy-breakout-sustainable-coming-weeks",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_fantasy_Rome_Odunze/dm_261206_fantasy_Rome_Odunze.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T00:43:07Z",
-      "headline": "Fantasy football Week 13 inactives: Who's in and who's out?",
-      "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-      "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active",
-      "image": "https://a.espncdn.com/photo/2026/1207/r1756642_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T00:42:24Z",
-      "headline": "Is Ladd McConkey finally a legit fantasy starter?",
-      "description": "Is Ladd McConkey finally a legit fantasy starter?",
-      "url": "https://www.espn.com/video/clip/_/id/50709176/is-ladd-mcconkey-legit-fantasy-starter",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_fantasy_Ladd_McConkey/dm_261206_fantasy_Ladd_McConkey.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T00:41:48Z",
-      "headline": "Why Bucky Irving has earned matchup-proof fantasy status for Week 14",
-      "description": "Why Bucky Irving has earned matchup-proof fantasy status for Week 14",
-      "url": "https://www.espn.com/video/clip/_/id/50709110/why-bucky-irving-earned-matchup-proof-fantasy-status-week-14",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_Bucky_Irving_Wk_13/dm_261206_Bucky_Irving_Wk_13.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T00:41:09Z",
-      "headline": "Why you should target Marcus Mariota as a fantasy QB streamer",
-      "description": "Why you should target Marcus Mariota as a fantasy QB streamer",
-      "url": "https://www.espn.com/video/clip/_/id/50709053/why-target-marcus-mariota-fantasy-qb-streamer",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_Daniels-Mariota/dm_261206_Daniels-Mariota.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T02:09:32Z",
-      "headline": "Broncos push through grief, roll past Dolphins 41-10 as they pay tribute to Jamar Cain",
-      "description": "\u2014 Jamar Cain didn't just tutor Denver's defensive line. He served as a life coach to players at all positions.",
-      "url": "http://www.espn.com/nfl/recap?gameId=401873103",
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873103.png?templateId=espn.applewatch.awayhome.1"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T01:21:13Z",
-      "headline": "Brock Purdy caps whirlwind weekend by leading 49ers to win",
-      "description": "Brock Purdy made it from the Bay Area to the East Coast after the birth of his daughter Friday night to lead the Niners to a win over the Giants.",
-      "url": "https://www.espn.com/nfl/story/_/id/50708996/brock-purdy-whirlwind-weekend-49ers-win-giants",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756574_600x400_3-2.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T00:04:08Z",
-      "headline": "Caleb Williams, Joe Burrow headline weatherproof Week 13 fashion",
-      "description": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
-      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756518_608x342_16-9.png"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T01:40:08Z",
-      "headline": "Shedeur Sanders pays homage to dad, Deion, with high step in Browns' win",
-      "description": "Shedeur Sanders paid homage to his father, Deion Sanders, with an impromptu high step as part of his 75-yard rushing effort in the Browns' victory.",
-      "url": "https://www.espn.com/nfl/story/_/id/50708715/shedeur-sanders-pays-homage-dad-deion-high-step-win",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756571_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T03:10:30Z",
-      "headline": "Giants downplay Malik Nabers' sideline outburst in loss to 49ers",
-      "description": "Giants receiver Malik Nabers was seen yelling in the direction of quarterback J.J. McCarthy and quarterbacks coach Brian Callahan during Sunday's loss to the 49ers. Those involved downplayed the situation after the game.",
-      "url": "https://www.espn.com/nfl/story/_/id/50708668/giants-downplay-malik-nabers-sideline-outburst-loss-49ers",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756610_600x400_3-2.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T01:20:57Z",
-      "headline": "Chase Brown, Bengals acknowledge frustration with ground game stuck in neutral",
-      "description": "After another lackluster rushing game, Bengals running back Chase Brown acknowledged a bit of frustration with his lack of touches.",
-      "url": "https://www.espn.com/nfl/story/_/id/50708534/chase-brown-bengals-say-rushing-attack-needs-better",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756578_600x600_1-1.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-06T23:50:32Z",
-      "headline": "Titans' Saleh enthused by QB Ward's play, connection with WR Tate",
-      "description": "Cam Ward gave something for Titans fans to be excited about after throwing for 285 yards and two TDs while connecting on big plays with rookie Carnell Tate.",
-      "url": "https://www.espn.com/nfl/story/_/id/50708457/saleh-enthused-qb-ward-play-connection-wr-tate",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756564_600x400_3-2.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T00:12:08Z",
-      "headline": "Malik Mustapha, C.J. West exit Niners' win with injuries",
-      "description": "Malik Mustapha (forearm) and defensive tackle C.J. West (knee) left Sunday's win against the New York Giants because of injuries and did not return.",
-      "url": "https://www.espn.com/nfl/story/_/id/50708134/malik-mustapha-cj-west-exit-niners-win-injuries",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756575_600x600_1-1.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-06T22:56:46Z",
-      "headline": "Why Michael Florio has mixed emotions about Omarion Hampton's Week 13",
-      "description": "Why Michael Florio has mixed emotions about Omarion Hampton's Week 13",
-      "url": "https://www.espn.com/video/clip/_/id/50708060/why-michael-florio-mixed-emotions-omarion-hampton-week-13",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_florio_on_hampton/dm_261206_florio_on_hampton.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-06T22:31:19Z",
-      "headline": "Florio: Croskey-Merritt has been an 'unsung hero' last several weeks",
-      "description": "Florio: Croskey-Merritt has been an 'unsung hero' last several weeks",
-      "url": "https://www.espn.com/video/clip/_/id/50707662/croskey-merritt-unsung-hero-last-several-weeks",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_fantasy_jcm/dm_261206_fantasy_jcm.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-06T22:17:54Z",
-      "headline": "Why Eric Moody is excited about Cam Ward, Carnell Tate moving forward",
-      "description": "Why Eric Moody is excited about Cam Ward, Carnell Tate moving forward",
-      "url": "https://www.espn.com/video/clip/_/id/50707490/why-eric-moody-excited-cam-ward-carnell-tate-moving-forward",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_fantasy_ward_and_tate/dm_261206_fantasy_ward_and_tate.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-06T23:29:33Z",
-      "headline": "Jordan Love's 344 yards and 3 TDs lift the Packers over the reeling Saints, 33-20",
-      "description": "\u2014 Green Bay Packers coach Matt LaFleur was relieved \u2014 but not entirely pleased \u2014 by the way his team looked against a struggling New Orleans Saints team that has come under intense criticism from its own fans.",
-      "url": "http://www.espn.com/nfl/recap?gameId=401873099",
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873099.png?templateId=espn.applewatch.awayhome.1"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-06T21:43:39Z",
-      "headline": "Eric Moody: You never bench a guy like Ja'Marr Chase in fantasy",
-      "description": "Eric Moody: You never bench a guy like Ja'Marr Chase in fantasy",
-      "url": "https://www.espn.com/video/clip/_/id/50707106/never-bench-guy-jamarr-chase-fantasy",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_Eric_Moody_You_never_bench_a_guy_like_JaMarr_Chase_in_fantasy/dm_261206_Eric_Moody_You_never_bench_a_guy_like_JaMarr_Chase_in_fantasy.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-06T21:53:24Z",
-      "headline": "Washington Commanders vs. Tennessee Titans Game Highlights",
-      "description": "Washington Commanders vs. Tennessee Titans Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50707093/washington-commanders-vs-tennessee-titans-game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/b9ca0cb8-c122-4935-91d9-26742e49ea3c/b9ca0cb8-c122-4935-91d9-26742e49ea3c.jpg"
-    },
-    {
-      "captured_at": "2026-12-07T08:07:11.646296+00:00",
-      "published": "2026-12-07T01:16:32Z",
-      "headline": "Shedeur Sanders throws 2 TD passes and Browns sack Joe Burrow 5 times in 27-10 win over Bengals",
-      "description": "\u2014 If the Cleveland Browns were hoping to cheer up Deshaun Watson with a get-well-soon gift, Sunday's 27-10 victory over the Cincinnati Bengals was a good start.",
-      "url": "http://www.espn.com/nfl/recap?gameId=401873097",
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873097.png?templateId=espn.applewatch.awayhome.1"
     }
   ]
 }

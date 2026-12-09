@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-08T18:23:04.216206+00:00",
+  "checked_at": "2026-12-09T11:19:47.352984+00:00",
   "source_ok": true,
   "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/news?limit=100",
   "error": null,
   "article_count": 50,
   "article_image_count": 49,
-  "injury_mention_count": 2705
+  "injury_mention_count": 2711
 }

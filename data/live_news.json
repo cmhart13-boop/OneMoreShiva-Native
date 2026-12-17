@@ -1,10 +1,258 @@
 {
-  "captured_at": "2026-12-17T13:01:09.008709+00:00",
+  "captured_at": "2026-12-17T22:03:45.477603+00:00",
   "source_ok": true,
   "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/news?limit=100",
   "articles": [
     {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
+      "published": "2026-12-17T21:58:38Z",
+      "headline": "Jacksonville Jaguars star Travis Hunter dives into his fish collection",
+      "description": "The Jaguars CB/WR has bass, catfish and more in outdoor ponds and indoor tanks at his home.",
+      "url": "https://www.espn.com/nfl/story/_/id/50812014/travis-hunter-jacksonville-jaguars-fish",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761339_1296x729_16-9.png"
+    },
+    {
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
+      "published": "2026-12-17T21:56:32Z",
+      "headline": "Trevor Lawrence and the Jaguars can clinch the AFC South title with a win over division-rival Texans",
+      "description": "\u2014 Jacksonville Jaguars coach Liam Coen needs to say very little to get his team ready this week to",
+      "url": "http://www.espn.com/nfl/preview?gameId=401873132",
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873132.png?templateId=espn.applewatch.awayhome.1"
+    },
+    {
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
+      "published": "2026-12-17T21:50:04Z",
+      "headline": "NFL depth charts for all 32 teams for 2026 season",
+      "description": "Here are the latest NFL depth charts for all 32 teams.",
+      "url": "https://www.espn.com/nfl/story/_/id/29098001/nfl-depth-charts-all-32-teams",
+      "image": "https://a.espncdn.com/photo/2023/0413/r1158435_2_608x342_16-9.jpg"
+    },
+    {
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
+      "published": "2026-12-17T21:42:32Z",
+      "headline": "Bears coach Johnson sees plenty of similarities as Chicago faces the Bills in matchup of 11-2 teams",
+      "description": "\u2014 It didn\u2019t take Chicago Bears coach Ben Johnson long when scouting the Buffalo Bills this week to see the similarities between two of the NFL\u2019s more explosive offenses.",
+      "url": "http://www.espn.com/nfl/preview?gameId=401873126",
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873126.png?templateId=espn.applewatch.awayhome.1"
+    },
+    {
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
+      "published": "2026-12-17T21:48:29Z",
+      "headline": "Chargers star safety Derwin James activated from IR",
+      "description": "The Chargers activated safety Derwin James Jr. from injured reserve ahead of Thursday night's game against the 49ers.",
+      "url": "https://www.espn.com/nfl/story/_/id/50812237/chargers-safety-derwin-james-activated-ir",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761346_1296x729_16-9.jpg"
+    },
+    {
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
+      "published": "2026-12-17T21:01:00Z",
+      "headline": "Washington Commanders thrilled with rookie LB Sonny Styles after 13 NFL games",
+      "description": "Washington is thrilled so far with Styles -- by his play, work ethic, demeanor, and desire to improve.",
+      "url": "https://www.espn.com/nfl/story/_/id/50811595/commanders-thrilled-sonny-styles-rookie-roy-nfl-draft",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761319_608x342_16-9.jpg"
+    },
+    {
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
+      "published": "2026-12-17T21:19:26Z",
+      "headline": "Brandon Aiyuk, on comeback trail, misses 1st practice since joining Commanders",
+      "description": "Brandon Aiyuk didn't practice Thursday, the first time the WR has sat out since joining the Commanders three weeks ago.",
+      "url": "https://www.espn.com/nfl/story/_/id/50811924/brandon-aiyuk-misses-1st-practice-joining-commanders",
+      "image": "https://a.espncdn.com/photo/2026/1202/r1754681_1296x729_16-9.jpg"
+    },
+    {
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
+      "published": "2026-12-17T21:02:12Z",
+      "headline": "Steelers' DK Metcalf explains root of MNF sideline frustration: 'I hate losing'",
+      "description": "Steelers wide receiver DK Metcalf on Thursday explained the root of his frustrations Monday night and downplayed the tense moment.",
+      "url": "https://www.espn.com/nfl/story/_/id/50811905/steelers-dk-metcalf-explains-root-mnf-sideline-frustration",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761328_1296x729_16-9.jpg"
+    },
+    {
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
+      "published": "2026-12-17T20:37:33Z",
+      "headline": "Steelers and Ravens face off with new faces on the sideline, but the same old intensity",
+      "description": "\u2014 Cam Heyward has been part of one of the NFL's most bitter rivalries for the better part of two decades.",
+      "url": "http://www.espn.com/nfl/preview?gameId=401873128",
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873128.png?templateId=espn.applewatch.awayhome.1"
+    },
+    {
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
+      "published": "2026-12-17T21:04:23Z",
+      "headline": "Bears RB D'Andre Swift to return to lineup vs. Bills",
+      "description": "Bears running back D'Andre Swift will be back in the lineup Saturday against the Bills after missing last week's win over the Dolphins.",
+      "url": "https://www.espn.com/nfl/story/_/id/50811854/bears-rb-dandre-swift-return-lineup-vs-bills",
+      "image": "https://a.espncdn.com/photo/2026/0913/r1716206_600x400_3-2.jpg"
+    },
+    {
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
+      "published": "2026-12-17T21:26:23Z",
+      "headline": "Chiefs' Patrick Mahomes (hamstring) expects to play Monday against Patriots",
+      "description": "Chiefs QB Patrick Mahomes expects to play vs. the Patriots, and he said he doesn't anticipate that he'll have any limitations despite straining his hamstring.",
+      "url": "https://www.espn.com/nfl/story/_/id/50811759/chiefs-mahomes-hamstring-expects-play-monday-vs-patriots",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761321_1296x729_16-9.jpg"
+    },
+    {
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
+      "published": "2026-12-17T20:16:32Z",
+      "headline": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
+      "description": "Here's a look at what each NFL team is wearing in Week 15, led by an alternate helmet for the Buffalo Bills.",
+      "url": "https://www.espn.com/nfl/story/_/id/50793237/nfl-week-15-uniforms",
+      "image": "https://a.espncdn.com/photo/2026/1216/16x9.jpg"
+    },
+    {
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
+      "published": "2026-12-17T20:11:04Z",
+      "headline": "Records show Eagles have abandoned attempt to trademark 'Tush Push'",
+      "description": "The team initially filed the application in December 2023.",
+      "url": "https://www.espn.com/nfl/story/_/id/50810863/philadelphia-eagles-trademark-tush-push-abandon",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761267_608x342_16-9.jpg"
+    },
+    {
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
+      "published": "2026-12-17T20:09:02Z",
+      "headline": "Frank Reich says he has 'underperformed' amid Jets' prolonged red zone struggles",
+      "description": "Offensive coordinator Frank Reich said he has \"underperformed\" amid the Jets' struggles this season in the red zone.",
+      "url": "https://www.espn.com/nfl/story/_/id/50811427/jets-frank-reich-says-underperformed-amid-rz-struggles",
+      "image": "https://a.espncdn.com/photo/2026/1204/r1755550_1296x729_16-9.jpg"
+    },
+    {
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
+      "published": "2026-12-17T19:36:33Z",
+      "headline": "Titans chase a rare Colts sweep as both teams fight through rough seasons",
+      "description": "\u2014 The Tennessee Titans have a chance Sunday to do something this franchise has not done since 2022 or much at all against the Indianapolis Colts....",
+      "url": "http://www.espn.com/nfl/preview?gameId=401873131",
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873131.png?templateId=espn.applewatch.awayhome.1"
+    },
+    {
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
+      "published": "2026-12-17T21:54:49Z",
+      "headline": "Robinson supporting Irving as RB says on IG, 'I'm not a football player anymore'",
+      "description": "Buccaneers offensive coordinator Zac Robinson said Thursday that everyone on the team is supporting the star running back.",
+      "url": "https://www.espn.com/nfl/story/_/id/50811373/buccaneers-oc-zac-robinson-says-supporting-bucky-irving",
+      "image": "https://a.espncdn.com/photo/2026/0526/r1664116_1296x729_16-9.jpg"
+    },
+    {
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
+      "published": "2026-12-17T19:55:55Z",
+      "headline": "Fantasy football buzz: Judkins remains sidelined, could sit out again in Week 15",
+      "description": "Raheim Sanders and Dylan Sampson shined in Week 14 and could be asked for an encore on Sunday vs. the Giants.",
+      "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761282_1296x729_16-9.jpg"
+    },
+    {
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
+      "published": "2026-12-17T19:15:27Z",
+      "headline": "Sources: Giants center Bryan Hudson to miss rest of season",
+      "description": "Giants center Bryan Hudson will miss the rest of the season with an ankle injury, sources told ESPN, with John Michael Schmitz returning to the starting role.",
+      "url": "https://www.espn.com/nfl/story/_/id/50811093/sources-giants-lose-center-bryan-hudson-rest-season",
+      "image": "https://a.espncdn.com/photo/2024/0417/r1320363_1296x729_16-9.jpg"
+    },
+    {
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
+      "published": "2026-12-17T18:57:33Z",
+      "headline": "Plenty of familiar faces returning to Lambeau Field as the Packers host the Dolphins",
+      "description": "\u2014 The stakes involved for the home team remove much of the sentiment from what amounts to a reunion weekend when the Miami Dolphins visit the Green Bay Packers.",
+      "url": "http://www.espn.com/nfl/preview?gameId=401873133",
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873133.png?templateId=espn.applewatch.awayhome.1"
+    },
+    {
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
+      "published": "2026-12-17T18:59:01Z",
+      "headline": "Week 15 TNF 49ers at Chargers: Highlights, key plays",
+      "description": "We will have all the biggest plays and highlights from the Chargers versus 49ers at SoFi Stadium.",
+      "url": "https://www.espn.com/nfl/story/_/id/50810635/nfl-thursday-night-football-49ers-chargers-purdy-herbert",
+      "image": "https://a.espncdn.com/photo/2026/1123/r1750061_608x342_16-9.jpg"
+    },
+    {
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
+      "published": "2026-12-17T18:21:51Z",
+      "headline": "Stephen A.: Biggest threat to Bills in AFC is the Bengals",
+      "description": "Stephen A.: Biggest threat to Bills in AFC is the Bengals",
+      "url": "https://www.espn.com/video/clip/_/id/50810705/biggest-threat-bills-afc-bengals",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/ss_20261217_130805765_3794986/ss_20261217_130805765_3794986.jpg"
+    },
+    {
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
+      "published": "2026-12-17T17:53:48Z",
+      "headline": "Panthers to face one of biggest challenges yet: Joe Burrow, Bengals",
+      "description": "Carolina's coverage issues on pass defense could spell trouble against Cincinnati's explosive playmakers.",
+      "url": "https://www.espn.com/nfl/story/_/id/50808236/carolina-panthers-defense-challenge-bengals-week-15",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761104_608x342_16-9.jpg"
+    },
+    {
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
+      "published": "2026-12-17T16:06:35Z",
+      "headline": "Why Mike Clay is very worried about Dak vs. the Rams",
+      "description": "Why Mike Clay is very worried about Dak vs. the Rams",
+      "url": "https://www.espn.com/video/clip/_/id/50809852/why-mike-clay-very-worried-dak-vs-rams",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/ss_20261217_110236148_3794881/ss_20261217_110236148_3794881.jpg"
+    },
+    {
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
+      "published": "2026-12-17T16:15:23Z",
+      "headline": "Why Daniel Dopp is in on RJ Harvey in Week 15",
+      "description": "Why Daniel Dopp is in on RJ Harvey in Week 15",
+      "url": "https://www.espn.com/video/clip/_/id/50809843/why-daniel-dopp-rj-harvey-week-15",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/ss_20261217_110106780_3794876/ss_20261217_110106780_3794876.jpg"
+    },
+    {
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
+      "published": "2026-12-17T16:39:16Z",
+      "headline": "Field Yates: Khalil Shakir is trending up in a notable way",
+      "description": "Field Yates: Khalil Shakir is trending up in a notable way",
+      "url": "https://www.espn.com/video/clip/_/id/50809820/khalil-shakir-trending-notable-way",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/ss_20261217_105804158_3794875/ss_20261217_105804158_3794875.jpg"
+    },
+    {
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
+      "published": "2026-12-17T16:13:39Z",
+      "headline": "Stephen A.: Lions-Vikings is contingent on Jahmyr Gibbs' availability",
+      "description": "Stephen A.: Lions-Vikings is contingent on Jahmyr Gibbs' availability",
+      "url": "https://www.espn.com/video/clip/_/id/50809814/lions-vikings-contingent-jahmyr-gibbs-availability",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/ss_20261217_105551104_3794872660/ss_20261217_105551104_3794872660.jpg"
+    },
+    {
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
+      "published": "2026-12-17T16:24:10Z",
+      "headline": "How D'Andre Swift affects Kyle Monangai's fantasy stock for Week 15",
+      "description": "How D'Andre Swift affects Kyle Monangai's fantasy stock for Week 15",
+      "url": "https://www.espn.com/video/clip/_/id/50809789/how-dandre-swift-affects-kyle-monangai-fantasy-stock-week-15",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/ss_20261217_105438226_3794870/ss_20261217_105438226_3794870.jpg"
+    },
+    {
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
+      "published": "2026-12-17T16:25:00Z",
+      "headline": "Field Yates pushes back on Jaylen Warren as a lineup lock",
+      "description": "Field Yates pushes back on Jaylen Warren as a lineup lock",
+      "url": "https://www.espn.com/video/clip/_/id/50809773/field-yates-pushes-back-jaylen-warren-lineup-lock",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/ss_20261217_105008425_3794869/ss_20261217_105008425_3794869.jpg"
+    },
+    {
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
+      "published": "2026-12-17T15:03:04Z",
+      "headline": "Why Taylor Lewan, Adam Schefter aren't counting out Patrick Mahomes",
+      "description": "Why Taylor Lewan, Adam Schefter aren't counting out Patrick Mahomes",
+      "url": "https://www.espn.com/video/clip/_/id/50809249/why-taylor-lewan-adam-schefter-counting-patrick-mahomes",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/ss_20261217_094711451_3794836/ss_20261217_094711451_3794836.jpg"
+    },
+    {
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
+      "published": "2026-12-17T15:17:15Z",
+      "headline": "How to bet 49ers-Chargers: Tips, analysis and our top prop plays",
+      "description": "Odds, analysis and recommended plays to help you bet Thursday's 49ers-Chargers game.",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50444105/nfl-week-15-odds-49ers-chargers-betting-preview-props",
+      "image": "https://a.espncdn.com/photo/2026/1216/r1760891_1296x729_16-9.jpg"
+    },
+    {
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
+      "published": "2026-12-17T14:42:48Z",
+      "headline": "Fantasy playbook: Week 15's lineup locks and projected scores for each game",
+      "description": "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
+      "url": "https://www.espn.com/fantasy/football/story/_/id/50789151/fantasy-playbook-projections-lineup-locks-week-15-shadow",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761116_576x324_16-9.jpg"
+    },
+    {
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
       "published": "2026-12-17T11:44:38Z",
       "headline": "Fantasy football: Players to trade for, trade away in dynasty leagues",
       "description": "With the fantasy regular season behind us, many in dynasty leagues are left looking ahead to next season and how to improve their team.",
@@ -12,23 +260,23 @@
       "image": "https://a.espncdn.com/photo/2026/1216/r1760881_1296x729_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
-      "published": "2026-12-17T12:04:07Z",
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
+      "published": "2026-12-17T16:54:09Z",
       "headline": "Race to the top of the 2027 NFL draft: Sizing up scenarios in the top five picks",
       "description": "There are nine teams with legitimate shots at picking in the top five at the NFL draft next April. How could the final four weeks of the season shake things up?",
       "url": "https://www.espn.com/nfl/story/_/id/50789931/early-2027-draft-top-five-picks-race-dolphins-chargers-titans",
       "image": "https://a.espncdn.com/photo/2026/1216/r1760922_608x342_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
-      "published": "2026-12-17T11:53:56Z",
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
+      "published": "2026-12-17T15:01:26Z",
       "headline": "The Vikings got Kirk Cousins for games like SNF vs. Lions",
       "description": "Minnesota hopes he generates more success against good teams than he did in his first stint with the team.",
       "url": "https://www.espn.com/nfl/story/_/id/50799200/minnesota-vikings-kirk-cousins-snf-detroit-lions",
       "image": "https://a.espncdn.com/photo/2026/1216/r1760781_608x342_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
       "published": "2026-12-17T11:00:01Z",
       "headline": "Can Shane Day keep Chargers' offense, Justin Herbert rolling against 49ers?",
       "description": "After the firing of its offensive coordinator, the Los Angeles offense looked impressive in its first game under Shane Day.",
@@ -36,15 +284,15 @@
       "image": "https://a.espncdn.com/photo/2026/1216/r1760806_608x342_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
-      "published": "2026-12-17T12:01:54Z",
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
+      "published": "2026-12-17T13:51:01Z",
       "headline": "Why Packers want Jordan Love to run -- at least a bit more",
       "description": "Love has been posting great passing numbers but hasn't let loose with his legs -- yet.",
       "url": "https://www.espn.com/nfl/story/_/id/50803260/green-bay-packers-jordan-love-run-miami-dolphins",
       "image": "https://a.espncdn.com/photo/2026/1216/r1760958_608x342_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
       "published": "2026-12-17T11:43:38Z",
       "headline": "Four keys to the Denver Broncos finishing the season strong for the playoff push",
       "description": "The Broncos control their own destiny for the No. 1 seed, but there's plenty up in the air on that quest. Here are four things to watch over the final month.",
@@ -52,15 +300,15 @@
       "image": "https://a.espncdn.com/photo/2026/1216/r1760886_608x342_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
-      "published": "2026-12-17T11:52:07Z",
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
+      "published": "2026-12-17T18:02:37Z",
       "headline": "What is Kyle Shanahan's impact on 49ers? 10 stories from his 10 years as coach",
       "description": "In Shanahan's 10th season as the 49ers' head coach, we asked 10 players and staffers to share top moments from the past decade.",
       "url": "https://www.espn.com/nfl/story/_/id/50799583/san-francisco-49ers-kyle-shanahan-10-years-anecdotes",
       "image": "https://a.espncdn.com/photo/2026/1216/nfl_shanahan-anecdotes_16x9.jpg"
     },
     {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
       "published": "2026-12-17T04:55:42Z",
       "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
       "description": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
@@ -68,7 +316,7 @@
       "image": "https://a.espncdn.com/photo/2026/1202/r1754515_944x531_16-9.png"
     },
     {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
       "published": "2026-12-17T02:29:35Z",
       "headline": "Jay-Z's Super Bowl halftime debut could be a family affair",
       "description": "The Carters could spend Valentine's Day sharing the Super Bowl halftime stage for the first time.",
@@ -76,7 +324,7 @@
       "image": "https://a.espncdn.com/photo/2026/1216/r1760948_608x342_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
       "published": "2026-12-16T23:52:50Z",
       "headline": "Vikings WR Justin Jefferson hosts fashion show for local children's hospital",
       "description": "Justin Jefferson returned to host the fashion show at the children's hospital for the second consecutive year.",
@@ -84,7 +332,7 @@
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_111659849_3785882/ss_20261211_111659849_3785882.jpg"
     },
     {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
       "published": "2026-12-16T23:10:18Z",
       "headline": "Jaguars' Parker Washington to return after 3-game absence",
       "description": "Jaguars receiver Parker Washington will make his return from a shoulder injury on Sunday vs. the Texans as Jacksonville looks to potentially win the AFC South.",
@@ -92,15 +340,15 @@
       "image": "https://a.espncdn.com/photo/2026/1105/r1741380_1296x729_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
-      "published": "2026-12-17T00:40:35Z",
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
+      "published": "2026-12-17T14:32:12Z",
       "headline": "Inside Anthony Richardson's 'terrifying' eye injury",
       "description": "Just over a year ago, Colts QB Anthony Richardson wasn't sure he'd play again, and now he's looking for his second straight win.",
       "url": "https://www.espn.com/nfl/story/_/id/50803041/colts-anthony-richardson-sr-eye-injury",
       "image": "https://a.espncdn.com/photo/2026/1216/r1760947_1296x729_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
       "published": "2026-12-16T22:04:08Z",
       "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
       "description": "Amid rookie Dominic Zvada's kicking struggles this season, the Giants are switching to Ben Sauls for Sunday's game against the Browns, coach John Harbaugh said.",
@@ -108,7 +356,7 @@
       "image": "https://a.espncdn.com/photo/2026/1216/r1760905_600x400_3-2.jpg"
     },
     {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
       "published": "2026-12-16T21:44:22Z",
       "headline": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
       "description": "Why fantasy managers shouldn't write off Matthew Stafford in Week 15",
@@ -116,7 +364,7 @@
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160559500_3793456/ss_20261216_160559500_3793456.jpg"
     },
     {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
       "published": "2026-12-16T21:31:58Z",
       "headline": "Why Cockcroft has the Packers as this week\u2019s streaming defense to get",
       "description": "Why Cockcroft has the Packers as this week\u2019s streaming defense to get",
@@ -124,7 +372,7 @@
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160518334_3793454/ss_20261216_160518334_3793454.jpg"
     },
     {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
       "published": "2026-12-16T21:38:14Z",
       "headline": "Why Easton Mascarenas-Arnold is a good IDP pickup in Week 15",
       "description": "Why Easton Mascarenas-Arnold is a good IDP pickup in Week 15",
@@ -132,7 +380,7 @@
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160305558_3793452/ss_20261216_160305558_3793452.jpg"
     },
     {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
       "published": "2026-12-16T20:46:54Z",
       "headline": "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup",
       "description": "Kedon Slovis will start at quarterback for the Cardinals for the second game in a row on Sunday.",
@@ -140,7 +388,7 @@
       "image": "https://a.espncdn.com/photo/2026/1207/r1756673_1296x729_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
       "published": "2026-12-16T21:44:48Z",
       "headline": "Drake Maye to join Patriots on Kansas City trip in latest step in QB's recovery",
       "description": "Drake Maye has taken a step forward in his recovery from a fractured right fibula and will join the Patriots on their road trip to face the Chiefs on Monday.",
@@ -148,260 +396,12 @@
       "image": "https://a.espncdn.com/photo/2026/1115/r1746203_1296x729_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
+      "captured_at": "2026-12-17T22:03:45.477603+00:00",
       "published": "2026-12-16T20:32:01Z",
       "headline": "Todd Monken doesn't want Cleveland Browns players to be like Patrick Star",
       "description": "The Cleveland Browns coach made a pointed \"SpongeBob SquarePants\" reference in a news conference Wednesday.",
       "url": "https://www.espn.com/nfl/story/_/id/50801246/todd-monken-cleveland-browns-spongebob",
       "image": "https://a.espncdn.com/photo/2026/1216/r1760832_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
-      "published": "2026-12-17T11:28:24Z",
-      "headline": "Titans rookie Carnell Tate says he heard preseason doubters: 'I kept receipts'",
-      "description": "Carnell Tate acknowledged that he \"took it personally\" when critics doubted his ability earlier this year, adding that he \"kept receipts.\"",
-      "url": "https://www.espn.com/nfl/story/_/id/50801489/titans-carnell-tate-early-doubters-kept-receipts",
-      "image": "https://a.espncdn.com/photo/2026/1122/r1749754_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
-      "published": "2026-12-16T19:59:38Z",
-      "headline": "Matt LaFleur disagrees with Bills player's take that Packers defense quit Sunday",
-      "description": "Packers coach Matt LaFleur does not think his defensive players quit during Sunday's loss to the Bills, as one Buffalo player suggested.",
-      "url": "https://www.espn.com/nfl/story/_/id/50801421/lafleur-packers-defense-quit-vs-bills",
-      "image": "https://a.espncdn.com/photo/2026/1216/r1760841_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
-      "published": "2026-12-16T19:42:42Z",
-      "headline": "Todd Bowles, Baker Mayfield address Bucky Irving's absence",
-      "description": "Todd Bowles, Baker Mayfield address Bucky Irving's absence",
-      "url": "https://www.espn.com/video/clip/_/id/50801312/todd-bowles-baker-mayfield-address-bucky-irving-absence",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/dm_261216_bowles_on_bucky/dm_261216_bowles_on_bucky.jpg"
-    },
-    {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
-      "published": "2026-12-16T19:47:15Z",
-      "headline": "Colts' Gardner placed on IR with fractured vertebra in neck, won't need surgery",
-      "description": "Colts cornerback Sauce Gardner will finish the season on injured reserve after fracturing a vertebra in his neck during the first half of their game at Philadelphia.",
-      "url": "https://www.espn.com/nfl/story/_/id/50801277/colts-sauce-gardner-neck-placed-ir-need-surgery",
-      "image": "https://a.espncdn.com/photo/2026/1209/r1757880_600x400_3-2.jpg"
-    },
-    {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
-      "published": "2026-12-16T18:58:19Z",
-      "headline": "Fantasy football rankings for Week 15: Quarterback",
-      "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785050/nfl-fantasy-football-rankings-2026-qb-quarterback",
-      "image": "https://a.espncdn.com/photo/2026/1215/r1760161_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
-      "published": "2026-12-16T18:58:55Z",
-      "headline": "Fantasy football rankings for Week 15: Running back",
-      "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785259/nfl-fantasy-football-rankings-2026-rb-running-back",
-      "image": "https://a.espncdn.com/photo/2026/1213/r1759592_2_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
-      "published": "2026-12-16T18:57:25Z",
-      "headline": "Fantasy football rankings for Week 15: Tight end",
-      "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785709/nfl-fantasy-football-rankings-2026-te-tight-end",
-      "image": "https://a.espncdn.com/photo/2026/1215/r1760191_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
-      "published": "2026-12-16T18:58:03Z",
-      "headline": "Fantasy football rankings for Week 15: Wide receiver",
-      "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785565/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
-      "image": "https://a.espncdn.com/photo/2026/1214/r1759739_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
-      "published": "2026-12-16T21:40:03Z",
-      "headline": "Fantasy football rankings for Week 15: D/ST",
-      "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785986/nfl-fantasy-football-rankings-2026-dst-defense",
-      "image": "https://a.espncdn.com/photo/2026/1027/r1736992_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
-      "published": "2026-12-16T18:57:01Z",
-      "headline": "Fantasy football rankings for Week 15: Kicker",
-      "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50786086/nfl-fantasy-football-rankings-2026-k-kicker",
-      "image": "https://a.espncdn.com/photo/2026/1207/r1756763_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
-      "published": "2026-12-16T18:49:27Z",
-      "headline": "Fantasy football rankings Week 15: PPR and superflex",
-      "description": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
-      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
-      "image": "https://a.espncdn.com/photo/2026/1004/r1725951_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
-      "published": "2026-12-16T21:49:05Z",
-      "headline": "Fantasy football rankings for Week 15: IDP",
-      "description": "Weekly fantasy football draft rankings for IDP leagues from Mike Clay, Tristan H. Cockcroft and Eric Moody.",
-      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50786140/nfl-fantasy-football-rankings-2026-idp",
-      "image": "https://a.espncdn.com/photo/2026/1215/r1760199_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
-      "published": "2026-12-17T11:47:49Z",
-      "headline": "Chuck Clark to miss Lions' game vs. Vikings after suspension upheld on appeal",
-      "description": "Lions safety Chuck Clark's one-game suspension for unsportsmanlike conduct has been upheld by hearing officer Ron Rivera, the NFL announced Wednesday.",
-      "url": "https://www.espn.com/nfl/story/_/id/50800830/clark-miss-lions-game-vs-vikings-suspension-upheld",
-      "image": "https://a.espncdn.com/photo/2026/1213/r1759498_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
-      "published": "2026-12-16T20:23:33Z",
-      "headline": "Buccaneers say Irving excused for 'personal reasons' amid RB's cryptic IG posts",
-      "description": "Buccaneers running back Bucky Irving has been excused from team activities Wednesday \"for personal reasons,\" coach Todd Bowles said.",
-      "url": "https://www.espn.com/nfl/story/_/id/50800472/buccaneers-say-bucky-irving-excused-personal-reasons",
-      "image": "https://a.espncdn.com/photo/2026/1216/r1760788_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
-      "published": "2026-12-16T18:22:16Z",
-      "headline": "Cardinals exec suspended for violating gambling policy to be charged",
-      "description": "In a filing Wednesday, federal prosecutors indicated that they intend to charge former Cardinals executive Ryan Gold with a felony.",
-      "url": "https://www.espn.com/nfl/story/_/id/50800048/cardinals-executive-ryan-gold-nfl-gambling-charged",
-      "image": "https://a.espncdn.com/photo/2019/0810/r582086_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
-      "published": "2026-12-16T17:25:32Z",
-      "headline": "49ers chase a first-round bye as the Chargers try to spring a Thursday night spoiler",
-      "description": "\u2014 The San Francisco 49ers own the No. 1 seed in the NFC with a one-game lead over the Chicago Bears, putting",
-      "url": "http://www.espn.com/nfl/preview?gameId=401873124",
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873124.png?templateId=espn.applewatch.awayhome.1"
-    },
-    {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
-      "published": "2026-12-16T17:12:25Z",
-      "headline": "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
-      "description": "Odds, spreads, totals and FPI predictions for every NFL game in Week 15.",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals",
-      "image": "https://a.espncdn.com/photo/2026/1214/r1759950_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
-      "published": "2026-12-16T16:37:44Z",
-      "headline": "Fantasy football flex and superflex rankings for Week 15",
-      "description": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
-      "url": "https://www.espn.com/fantasy/football/story/_/id/50790074/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
-      "image": "https://a.espncdn.com/photo/2026/1215/r1760350_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
-      "published": "2026-12-16T16:41:03Z",
-      "headline": "Why Stephen A. sees Rams as a bigger disappointment than the Cowboys",
-      "description": "Why Stephen A. sees Rams as a bigger disappointment than the Cowboys",
-      "url": "https://www.espn.com/video/clip/_/id/50799946/why-stephen-sees-rams-bigger-disappointment-cowboys",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_112038019_3793058683/ss_20261216_112038019_3793058683.jpg"
-    },
-    {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
-      "published": "2026-12-16T17:38:51Z",
-      "headline": "Cowboys' Jones on if coach's deal a factor when mulling change: 'Not at all'",
-      "description": "When asked by 105.3 The Fan in Dallas if a coach having years remaining on a contract would factor into his decision, Jerry Jones said, \"Not at all.",
-      "url": "https://www.espn.com/nfl/story/_/id/50799818/cowboys-jerry-jones-eying-final-four-games-progress",
-      "image": "https://a.espncdn.com/photo/2026/1216/r1760745_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
-      "published": "2026-12-16T16:37:49Z",
-      "headline": "Dopp, Clay make a board bet on Kyren Williams vs. Chase Brown",
-      "description": "Dopp, Clay make a board bet on Kyren Williams vs. Chase Brown",
-      "url": "https://www.espn.com/video/clip/_/id/50799794/dopp-clay-make-board-bet-kyren-williams-vs-chase-brown",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_110337634_3793042/ss_20261216_110337634_3793042.jpg"
-    },
-    {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
-      "published": "2026-12-16T21:27:38Z",
-      "headline": "Who's the better RB option in Week 15: Zach Charbonnet or James Cook?",
-      "description": "Who's the better RB option in Week 15: Zach Charbonnet or James Cook?",
-      "url": "https://www.espn.com/video/clip/_/id/50799741/zach-charbonnet-james-cook",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_105809623_3793037/ss_20261216_105809623_3793037.jpg"
-    },
-    {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
-      "published": "2026-12-16T16:20:30Z",
-      "headline": "Cam Ward vs. Jayden Daniels: Who\u2019s the better Week 15 QB option?",
-      "description": "Cam Ward vs. Jayden Daniels: Who\u2019s the better Week 15 QB option?",
-      "url": "https://www.espn.com/video/clip/_/id/50799712/whos-better-week-15-qb-option",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_105230065_3793034/ss_20261216_105230065_3793034.jpg"
-    },
-    {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
-      "published": "2026-12-16T15:50:45Z",
-      "headline": "How should fantasy managers handle uncertainty with Bucky Irving?",
-      "description": "How should fantasy managers handle uncertainty with Bucky Irving?",
-      "url": "https://www.espn.com/video/clip/_/id/50799662/how-fantasy-managers-handle-uncertainty-bucky-irving",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_104138167_3793030/ss_20261216_104138167_3793030.jpg"
-    },
-    {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
-      "published": "2026-12-16T15:43:24Z",
-      "headline": "Why Stephen A. says Bears-Bills game is more important for Chicago",
-      "description": "Why Stephen A. says Bears-Bills game is more important for Chicago",
-      "url": "https://www.espn.com/video/clip/_/id/50799593/why-stephen-says-bears-bills-game-more-important-chicago",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_103220326_3793024639/ss_20261216_103220326_3793024639.jpg"
-    },
-    {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
-      "published": "2026-12-16T15:40:11Z",
-      "headline": "Cade Otton's Week 15 fantasy preview",
-      "description": "Cade Otton's Week 15 fantasy preview",
-      "url": "https://www.espn.com/video/clip/_/id/50799592/cade-otton-week-15-fantasy-preview",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_103215663_3793023/ss_20261216_103215663_3793023.jpg"
-    },
-    {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
-      "published": "2026-12-16T17:36:53Z",
-      "headline": "NFL Week 15 latest intel, buzz questions, news, fantasy tips: What we're hearing",
-      "description": "Will the Eagles really move on from Nick Sirianni? Which coordinators could get head coach interest? And could the Commanders jump the Giants?",
-      "url": "https://www.espn.com/nfl/story/_/id/50789628/week-15-buzz-fantasy-predictions-graziano-fowler-2026",
-      "image": "https://a.espncdn.com/photo/2026/1216/r1760402_2_608x342_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
-      "published": "2026-12-16T15:57:00Z",
-      "headline": "Fantasy football buzz: Pick up Buccaneers RB Sean Tucker for matchups ahead",
-      "description": "With uncertainty in the Tampa Bay backfield, pick up Tucker immediately for the fantasy playoffs.",
-      "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-      "image": "https://a.espncdn.com/photo/2026/1216/r1760702_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
-      "published": "2026-12-16T14:48:19Z",
-      "headline": "DeVonta Smith's Week 15 fantasy preview",
-      "description": "DeVonta Smith's Week 15 fantasy preview",
-      "url": "https://www.espn.com/video/clip/_/id/50799021/devonta-smith-week-15-fantasy-preview",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_094451865_3793001/ss_20261216_094451865_3793001.jpg"
-    },
-    {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
-      "published": "2026-12-16T14:31:41Z",
-      "headline": "Fantasy football consistency ratings: 2024 to 2026",
-      "description": "The consistency ratings weigh both how consistent and how start-worthy players have been from 2024 to 2026.",
-      "url": "https://www.espn.com/fantasy/football/story/_/id/49954186/fantasy-football-rankings-consistency-ratings-start-sit-value",
-      "image": "https://a.espncdn.com/photo/2026/0923/r1720966_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-17T13:01:09.008709+00:00",
-      "published": "2026-12-16T14:27:33Z",
-      "headline": "Fantasy football consistency ratings for 2026",
-      "description": "The consistency ratings weigh how consistent, as well as how start-worthy, players have been in ESPN fantasy football leagues in 2026.",
-      "url": "https://www.espn.com/fantasy/football/story/_/id/50119375/2026-fantasy-football-rankings-start-sit",
-      "image": "https://a.espncdn.com/photo/2026/1117/r1746919_1296x729_16-9.jpg"
     }
   ]
 }

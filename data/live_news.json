@@ -1,10 +1,90 @@
 {
-  "captured_at": "2026-12-24T22:53:14.948037+00:00",
+  "captured_at": "2026-12-25T05:58:21.701629+00:00",
   "source_ok": true,
   "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/news?limit=100",
   "articles": [
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
+      "published": "2026-12-25T04:42:32Z",
+      "headline": "Stroud connects with Harrison to rally Texans past Eagles 17-13 in rainy Philly",
+      "description": "\u2014 C.J Stroud threw a 29-yard touchdown pass to Marvin Harrison Jr. with 46 seconds left and the Houston Texans batted down Tanner McKee's last-gasp pass in the end zone to beat the Philadelphia Eagles 17-13 on a rainy Thursday night.",
+      "url": "http://www.espn.com/nfl/recap?gameId=401873140",
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873140.png?templateId=espn.applewatch.awayhome.1"
+    },
+    {
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
+      "published": "2026-12-25T05:29:47Z",
+      "headline": "Texans score late to beat Eagles in sloppy Christmas Eve game",
+      "description": "Houston snapped a three-game losing streak in a comeback win over Philadelphia. Here's what we learned.\ufeff",
+      "url": "https://www.espn.com/nfl/story/_/id/50874851/2026-nfl-philadelphia-eagles-houston-texans-christmas-eve",
+      "image": "https://a.espncdn.com/photo/2026/1225/r1764067_608x342_16-9.jpg"
+    },
+    {
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
+      "published": "2026-12-25T05:56:06Z",
+      "headline": "Houston Texans vs. Philadelphia Eagles: Game Highlights",
+      "description": "Houston Texans vs. Philadelphia Eagles: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50876954/game-highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96.jpg"
+    },
+    {
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
+      "published": "2026-12-25T03:04:19Z",
+      "headline": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
+      "description": "Here's a look at what each NFL team is wearing in Week 16, led by the Chicago Bears debuting their Rivalries look.",
+      "url": "https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms",
+      "image": "https://a.espncdn.com/photo/2026/1224/r1763992_608x342_16-9.jpg"
+    },
+    {
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
+      "published": "2026-12-25T02:48:31Z",
+      "headline": "Eagles LB Jeremiah Trotter Jr. carted off with knee injury, ruled out vs. Texans",
+      "description": "Eagles linebacker Jeremiah Trotter Jr. was carted off after injuring a knee in the second quarter of Thursday night's game against the Texans.",
+      "url": "https://www.espn.com/nfl/story/_/id/50876393/eagles-lb-jeremiah-trotter-carted-knee-injury-vs-texans",
+      "image": "https://a.espncdn.com/photo/2026/1225/r1764046_600x400_3-2.jpg"
+    },
+    {
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
+      "published": "2026-12-25T04:51:43Z",
+      "headline": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
+      "description": "Check here for top moments and TDs from Week 16, starting with Thursday's Houston at Philadelphia game.",
+      "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026",
+      "image": "https://a.espncdn.com/photo/2026/1225/r1764041_608x342_16-9.jpg"
+    },
+    {
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
+      "published": "2026-12-24T23:59:07Z",
+      "headline": "Cold weather, bold fashion: Will Anderson Jr. leads NFL Week 16 arrivals",
+      "description": "NFL players set the tone in Week 16 by arriving in style.",
+      "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16",
+      "image": "https://a.espncdn.com/photo/2026/1224/r1764025_608x342_16-9.png"
+    },
+    {
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
+      "published": "2026-12-24T23:05:33Z",
+      "headline": "Titans' Cam Ward faces Raiders' Fernando Mendoza in a rare matchup of No. 1 pick QBs",
+      "description": "\u2014 If their college history is any indication, Sunday's meeting involving quarterbacks Cam Ward of Tennessee and Fernando Mendoza of Las Vegas should make for quite an offensive show.",
+      "url": "http://www.espn.com/nfl/preview?gameId=401873152",
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873152.png?templateId=espn.applewatch.awayhome.1"
+    },
+    {
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
+      "published": "2026-12-24T23:54:55Z",
+      "headline": "Fantasy football Week 16 inactives: Who is playing, who is out for Friday's games",
+      "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
+      "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active",
+      "image": "https://a.espncdn.com/photo/2026/1224/r1764014_1296x729_16-9.jpg"
+    },
+    {
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
+      "published": "2026-12-24T22:56:32Z",
+      "headline": "Buccaneers are looking to complete sweep as Falcons turn to QB Daniel Jones with an eye on 2027",
+      "description": "\u2014 An Atlanta Falcons team with four wins will unveil its fourth starting quarterback of the season when Daniel...",
+      "url": "http://www.espn.com/nfl/preview?gameId=401873146",
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873146.png?templateId=espn.applewatch.awayhome.1"
+    },
+    {
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
       "published": "2026-12-24T22:47:33Z",
       "headline": "Seahawks and Rams set for Christmas Day showdown with playoff implications",
       "description": "\u2014 The Los Angeles Rams and Seattle Seahawks will face each other twice in the final three games of the regular season \u2014 beginning on Christmas Day \u2014 in matchups with major playoff implications.",
@@ -12,23 +92,23 @@
       "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873143.png?templateId=espn.applewatch.awayhome.1"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
-      "published": "2026-12-24T22:46:33Z",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
+      "published": "2026-12-24T23:29:01Z",
       "headline": "Cardinals' Jeremiyah Love activated from IR, might return Sunday vs. Saints",
       "description": "Cardinals running back Jeremiyah Love was a limited participant at Thursday's practice and could return from a six-game absence Sunday against the Saints.",
       "url": "https://www.espn.com/nfl/story/_/id/50875333/cardinals-jeremiyah-love-activated-ir-return-vs-saints",
       "image": "https://a.espncdn.com/photo/2026/0907/r1712808_600x400_3-2.jpg"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
-      "published": "2026-12-24T22:41:50Z",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
+      "published": "2026-12-25T01:35:30Z",
       "headline": "Lions' Amon-Ra St. Brown hopes to play through broken rib against Giants",
       "description": "Lions receiver Amon-Ra St. Brown said he suffered a broken rib last week against the Vikings but will \"do everything I can to be out there\" Monday night against the Giants.",
       "url": "https://www.espn.com/nfl/story/_/id/50875230/lions-amon-ra-st-brown-hopes-play-broken-rib-vs-giants",
-      "image": ""
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_nfl_giants_lions_promo/dm_261223_nfl_giants_lions_promo.jpg"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
       "published": "2026-12-24T22:06:33Z",
       "headline": "Dolphins, Chargers set to play Sunday in a game with big draft implications",
       "description": "\u2014 The Miami Dolphins have the NFL's worst record at 1-13. The Los Angeles Chargers have the NFL's second-worst record at 2-12.",
@@ -36,15 +116,15 @@
       "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873150.png?templateId=espn.applewatch.awayhome.1"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
-      "published": "2026-12-24T22:05:33Z",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
+      "published": "2026-12-25T02:17:32Z",
       "headline": "Lions, Giants meet on Monday night in Motown, both hoping to take step toward winning division title",
       "description": "\u2014 The Detroit Lions have put themselves in position to potentially win the NFC North for the third time in four years despite losing some of their best players to injuries, with All-Pro receiver",
       "url": "http://www.espn.com/nfl/preview?gameId=401873155",
       "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873155.png?templateId=espn.applewatch.awayhome.1"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
       "published": "2026-12-24T22:02:33Z",
       "headline": "Trevor Lawrence is set to return as Jaguars play rare Sunday night road game at Cowboys",
       "description": "\u2014 Trevor Lawrence is expected to return for the Jacksonville Jaguars after spending more than a week in concussion protocol, which...",
@@ -52,7 +132,7 @@
       "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873154.png?templateId=espn.applewatch.awayhome.1"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
       "published": "2026-12-24T22:17:21Z",
       "headline": "Charbonnet out for Seahawks vs. Rams; Wilson set to lead backfield",
       "description": "The Seattle Seahawks ruled out running back Zach Charbonnet on Thursday for their Christmas Day matchup against the Los Angeles Rams because of a concussion.",
@@ -60,7 +140,7 @@
       "image": "https://a.espncdn.com/photo/2026/1224/r1764008_1296x729_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
       "published": "2026-12-24T21:48:32Z",
       "headline": "Tommy DeVito and Patriots will try to keep playoff push going when they face Geno Smith and Jets",
       "description": "\u2014 Geno Smith is not at all surprised by how Tommy DeVito has stepped in for the New England Patriots at quarterback and kept them in the thick of the AFC...",
@@ -68,15 +148,15 @@
       "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873151.png?templateId=espn.applewatch.awayhome.1"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
-      "published": "2026-12-24T22:27:55Z",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
+      "published": "2026-12-24T23:13:51Z",
       "headline": "Bears TE Colston Loveland set to return Christmas Day against Packers",
       "description": "Bears tight end Colston Loveland, who has been out since injuring his knee Nov. 26, will make his return Christmas Day against the Packers.",
       "url": "https://www.espn.com/nfl/story/_/id/50875118/bears-colston-loveland-set-return-christmas-day-vs-packers",
       "image": "https://a.espncdn.com/photo/2026/1222/r1763457_600x400_3-2.jpg"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
       "published": "2026-12-24T21:25:33Z",
       "headline": "Roles are reversed as the playoff-chasing Browns try to complete a sweep of the eliminated Ravens",
       "description": "If Cleveland's win over Baltimore back in Week 6 felt like some major fluke at the time, the weeks since then have put that notion to rest.",
@@ -84,7 +164,7 @@
       "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873149.png?templateId=espn.applewatch.awayhome.1"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
       "published": "2026-12-24T21:38:25Z",
       "headline": "Sources: Broncos' Alex Singleton has ankle procedure, targets playoff return",
       "description": "Broncos LB Alex Singleton, who has an NFL-high 155 tackles, had a procedure on his right ankle and is targeting a return during the playoffs, sources told ESPN.",
@@ -92,7 +172,7 @@
       "image": "https://a.espncdn.com/photo/2025/1215/r1589522_1296x729_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
       "published": "2026-12-24T21:05:33Z",
       "headline": "Saints QB Rattler looks to continue his recent ascent vs. the Cardinals and rookie Beck",
       "description": "\u2014 Saints rookie receiver Jordyn Tyson figures a number of Arizona football fans will be curious to see if quarterback Spencer Rattler can maintain his recent ascendance with New Orleans.",
@@ -100,7 +180,7 @@
       "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873148.png?templateId=espn.applewatch.awayhome.1"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
       "published": "2026-12-24T21:02:33Z",
       "headline": "49ers can make their postseason path easier by finally beating their nemesis, the Chiefs",
       "description": "\u2014 The San Francisco 49ers have lost five straight games to the Kansas City Chiefs, including two Super Bowls in heartbreaking fashion.",
@@ -108,7 +188,7 @@
       "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873153.png?templateId=espn.applewatch.awayhome.1"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
       "published": "2026-12-24T21:24:39Z",
       "headline": "Bengals' Chase Brown (ankle) questionable but trending toward playing vs. Colts",
       "description": "Bengals running back Chase Brown (ankle) is questionable but trending toward playing Sunday vs. the Colts after being a full participant at practice on Wednesday.",
@@ -116,7 +196,7 @@
       "image": "https://a.espncdn.com/photo/2026/1214/r1759929_1296x729_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
       "published": "2026-12-24T20:46:06Z",
       "headline": "'You only get one brain': Lawrence details importance of reporting concussions",
       "description": "'You only get one brain': Lawrence details importance of reporting concussions",
@@ -124,15 +204,7 @@
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/ss_20261224_154059090_3805617/ss_20261224_154059090_3805617.jpg"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
-      "published": "2026-12-24T21:10:40Z",
-      "headline": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
-      "description": "Here's a look at what each NFL team is wearing in Week 16, led by the Chicago Bears debuting their Rivalries look.",
-      "url": "https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms",
-      "image": "https://a.espncdn.com/photo/2026/1224/r1763992_608x342_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
       "published": "2026-12-24T21:07:11Z",
       "headline": "Jaguars' Trevor Lawrence clears concussion protocol, to start",
       "description": "Jaguars quarterback Trevor Lawrence is out of the NFL's concussion protocol and will return to the field against the Cowboys on Sunday.",
@@ -140,7 +212,7 @@
       "image": "https://a.espncdn.com/photo/2026/1019/r1732985_1296x729_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
       "published": "2026-12-24T19:50:33Z",
       "headline": "Steelers turn to rookie QB Will Howard as the surging Panthers visit Pittsburgh",
       "description": "\u2014 The hangover effect in the NFL is real. The Pittsburgh Steelers know they can't afford one when they host newly minted NFC South champion...",
@@ -148,7 +220,7 @@
       "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873144.png?templateId=espn.applewatch.awayhome.1"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
       "published": "2026-12-24T20:51:26Z",
       "headline": "Cowboys' Jerry Jones laments 'bum rap' about spending on coaches",
       "description": "Cowboys owner Jerry Jones said he has a \"bum rap\" about not spending money on coaching and that nobody in the NFL has spent more than he has.",
@@ -156,7 +228,7 @@
       "image": "https://a.espncdn.com/photo/2026/1104/r1741100_1296x729_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
       "published": "2026-12-24T19:15:42Z",
       "headline": "Fantasy football flex and superflex rankings for Week 16",
       "description": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
@@ -164,7 +236,7 @@
       "image": "https://a.espncdn.com/photo/2026/1127/r1752092_1296x729_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
       "published": "2026-12-24T19:03:33Z",
       "headline": "Packers-Bears rivalry has a different look for the second meeting of the season",
       "description": "\u2014 Micah Parsons missed Green Bay's first game of the season against Chicago. Same for Caleb Williams and Kyle Monangai of the Bears. Jeffery Simmons was playing for Tennessee the last time the teams faced each other.",
@@ -172,7 +244,7 @@
       "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873141.png?templateId=espn.applewatch.awayhome.1"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
       "published": "2026-12-24T19:01:33Z",
       "headline": "Bengals see Week 16 matchup against Colts as the start of their playoff drive",
       "description": "\u2014 The Cincinnati Bengals certainly understand how critical this week's game at Indianapolis could be.",
@@ -180,7 +252,7 @@
       "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873145.png?templateId=espn.applewatch.awayhome.1"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
       "published": "2026-12-24T18:22:39Z",
       "headline": "Cousins and the Vikings have a turnover problem that will be tested by the ball-hawking Commanders",
       "description": "\u2014 The 15th-year veteran version of Kirk Cousins the Minnesota Vikings welcomed back in an emergency midseason trade has revived their foundational downfield passing attack with more outward...",
@@ -188,7 +260,7 @@
       "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873147.png?templateId=espn.applewatch.awayhome.1"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
       "published": "2026-12-24T18:31:21Z",
       "headline": "Who will find the end zone? Top predicted TD scorers for Week 16",
       "description": "Mike Clay reveals his top predicted Week 16 TD scorers, including Derrick Henry, Kenneth Walker III and more.",
@@ -196,7 +268,7 @@
       "image": "https://a.espncdn.com/photo/2026/1224/r1763968_2_608x342_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
       "published": "2026-12-24T17:48:23Z",
       "headline": "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
       "description": "Build a winning DFS lineup with our DraftKings NFL Week 16 cheat sheet identifying the best stacks and values",
@@ -204,7 +276,7 @@
       "image": "https://a.espncdn.com/photo/2026/1224/r1763964_1296x729_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
       "published": "2026-12-24T18:03:04Z",
       "headline": "Best bets and top prop plays for Rams-Seahawks on Christmas Day",
       "description": "Odds, analysis and picks to help you bet Rams-Seahawks on Friday night.",
@@ -212,7 +284,7 @@
       "image": "https://a.espncdn.com/photo/2026/1202/r1754595_608x342_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
       "published": "2026-12-24T19:20:46Z",
       "headline": "Best bets and top prop plays for Bills-Broncos on Christmas Day",
       "description": "Odds, analysis and picks to help you bet Bills-Broncos on Friday afternoon.",
@@ -220,15 +292,15 @@
       "image": "https://a.espncdn.com/photo/2026/1202/r1754592_608x342_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
-      "published": "2026-12-24T17:06:33Z",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
+      "published": "2026-12-24T23:53:32Z",
       "headline": "A year after wild OT playoff finish, Broncos' Bo Nix and Bills' Josh Allen hit their stride again",
       "description": "\u2014 Heading into the Christmas Day showdown with Josh Allen and the Buffalo Bills, Denver Broncos quarterback Bo Nix finally looks like he's all the...",
       "url": "http://www.espn.com/nfl/preview?gameId=401873142",
       "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873142.png?templateId=espn.applewatch.awayhome.1"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
       "published": "2026-12-24T16:02:11Z",
       "headline": "Jerome Barkum, whose TD ended Jets' playoff drought in 1981, dies at 76",
       "description": "Jerome Barkum, who played his entire 12-year career with the Jets and scored one of the most memorable TDs in franchise history, has died at the age of 76.",
@@ -236,7 +308,7 @@
       "image": "https://a.espncdn.com/photo/2024/1214/r1427922_1296x729_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
       "published": "2026-12-24T16:29:30Z",
       "headline": "Best bets and top prop plays for Packers-Bears on Christmas Day",
       "description": "Odds, analysis and picks to help you bet Friday's Packers-Bears tilt.",
@@ -244,7 +316,7 @@
       "image": "https://a.espncdn.com/photo/2026/1202/r1754590_608x342_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
       "published": "2026-12-24T16:24:49Z",
       "headline": "Why Peter Schrager expects Bears to 'throttle' the Packers",
       "description": "Why Peter Schrager expects Bears to 'throttle' the Packers",
@@ -252,7 +324,7 @@
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/ss_20261224_102707882_3805472/ss_20261224_102707882_3805472.jpg"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
       "published": "2026-12-24T21:49:13Z",
       "headline": "Cowboys' CeeDee Lamb upset he has been fined 'well over' $200K",
       "description": "Cowboys wide receiver CeeDee Lamb voiced his frustration about continually being fined by the NFL this season, saying, \"If you don't want me here just say dat.\"",
@@ -260,7 +332,7 @@
       "image": "https://a.espncdn.com/photo/2026/1102/r1740044_1296x729_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
       "published": "2026-12-24T15:03:16Z",
       "headline": "Tim Hightower final inductee of the Fantasy Football Hall of Fame class of 2026",
       "description": "Tim Hightower went three years between NFL games but made up for lost time with a historic stretch for the fantasy football playoffs in 2015.",
@@ -268,7 +340,7 @@
       "image": "https://a.espncdn.com/photo/2026/1223/r1763732_1296x729_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
       "published": "2026-12-24T15:53:50Z",
       "headline": "Who will win the NFC North? Best bets to take the division",
       "description": "Three weeks remain in the NFL regular season. Who will come out on top in the hotly contested NFC North?",
@@ -276,7 +348,7 @@
       "image": "https://a.espncdn.com/photo/2026/1223/r1763541_608x342_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
       "published": "2026-12-24T16:29:32Z",
       "headline": "Best bets for Texans-Eagles on Christmas Eve: Tips, analysis and prop plays",
       "description": "Odds, analysis and recommended plays to help you bet Thursday night's game between the Texans and Eagles.",
@@ -284,7 +356,7 @@
       "image": "https://a.espncdn.com/photo/2026/1224/r1763809_608x342_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
       "published": "2026-12-24T17:52:26Z",
       "headline": "Fantasy playbook: Week 16's lineup locks and projected scores for each game",
       "description": "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
@@ -292,7 +364,7 @@
       "image": "https://a.espncdn.com/photo/2026/1224/r1763904_576x324_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
       "published": "2026-12-24T14:30:01Z",
       "headline": "How Shedeur Sanders can secure Browns' QB job moving forward",
       "description": "How Shedeur Sanders can secure Browns' QB job moving forward",
@@ -300,7 +372,7 @@
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/ss_20261224_091118104_3805442/ss_20261224_091118104_3805442.jpg"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
       "published": "2026-12-24T15:06:29Z",
       "headline": "'Mr. Irrelevant': John Tuggle's story delivers as a Giants tear-jerker",
       "description": "Onetime New York Giants fullback and special-teamer John Tuggle is the subject of a new movie being released in theaters nationwide on Christmas Day.",
@@ -308,7 +380,7 @@
       "image": "https://a.espncdn.com/photo/2026/1224/r1763802_399x225_16-9.png"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
       "published": "2026-12-24T15:05:40Z",
       "headline": "Why Louis Riddick expects Bills to represent AFC in the Super Bowl",
       "description": "Why Louis Riddick expects Bills to represent AFC in the Super Bowl",
@@ -316,7 +388,7 @@
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/ss_20261224_083748731_3805429523/ss_20261224_083748731_3805429523.jpg"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
       "published": "2026-12-24T12:34:23Z",
       "headline": "Fantasy football rankings for Week 16: Wide receiver",
       "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
@@ -324,84 +396,12 @@
       "image": "https://a.espncdn.com/photo/2026/1221/r1762939_1296x729_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
+      "captured_at": "2026-12-25T05:58:21.701629+00:00",
       "published": "2026-12-24T12:35:05Z",
       "headline": "Fantasy football rankings Week 16: PPR and superflex",
       "description": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
       "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
       "image": "https://a.espncdn.com/photo/2026/1222/r1763130_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
-      "published": "2026-12-24T12:34:43Z",
-      "headline": "Fantasy football rankings for Week 16: Running back",
-      "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850321/nfl-fantasy-football-rankings-2026-rb-running-back",
-      "image": "https://a.espncdn.com/photo/2026/1221/r1762929_2_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
-      "published": "2026-12-24T12:33:49Z",
-      "headline": "Fantasy football rankings for Week 16: D/ST",
-      "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855167/nfl-fantasy-football-rankings-2026-dst-defense",
-      "image": "https://a.espncdn.com/photo/2026/1222/r1763126_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
-      "published": "2026-12-24T12:33:15Z",
-      "headline": "Fantasy football rankings for Week 16: Quarterback",
-      "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850131/nfl-fantasy-football-rankings-2026-qb-quarterback",
-      "image": "https://a.espncdn.com/photo/2026/1221/r1762922_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
-      "published": "2026-12-24T12:32:17Z",
-      "headline": "Fantasy football rankings for Week 16: Kicker",
-      "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855070/nfl-fantasy-football-rankings-2026-k-kicker",
-      "image": "https://a.espncdn.com/photo/2026/1222/r1763125_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
-      "published": "2026-12-24T12:32:45Z",
-      "headline": "Fantasy football rankings for Week 16: Tight end",
-      "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50854954/nfl-fantasy-football-rankings-2026-te-tight-end",
-      "image": "https://a.espncdn.com/photo/2026/1222/r1763123_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
-      "published": "2026-12-24T12:31:28Z",
-      "headline": "Fantasy football rankings for Week 16: IDP",
-      "description": "Weekly fantasy football draft rankings for IDP leagues from Mike Clay, Tristan H. Cockcroft and Eric Moody.",
-      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855235/nfl-fantasy-football-rankings-2026-idp",
-      "image": "https://a.espncdn.com/photo/2026/1222/r1763127_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
-      "published": "2026-12-24T11:37:57Z",
-      "headline": "Don't be afraid to play these four players (and sit another four) in the fantasy playoffs",
-      "description": "There is no loyalty in fantasy football. It's about giving yourself the best chance to win this week.",
-      "url": "https://www.espn.com/fantasy/football/story/_/id/50868562/fantasy-football-playoffs-semifinal-start-sit-nfl-week-16",
-      "image": "https://a.espncdn.com/photo/2026/1223/r1763718_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
-      "published": "2026-12-24T11:35:19Z",
-      "headline": "NFL Week 16, Christmas games preview: Picks, predictions, schedule, betting odds",
-      "description": "Get ready for Bills-Broncos, 49ers-Chiefs and more. We have picks, predictions and more for the 16 games this week -- including three Christmas Day matchups.",
-      "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026",
-      "image": "https://a.espncdn.com/photo/2026/1221/r1762947_608x342_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-24T22:53:14.948037+00:00",
-      "published": "2026-12-24T11:10:04Z",
-      "headline": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
-      "description": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
-      "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
-      "image": "https://a.espncdn.com/photo/2026/1217/nfl_playoffprobabilities_tt_1296x729.jpg"
     }
   ]
 }

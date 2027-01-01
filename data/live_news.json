@@ -1,10 +1,194 @@
 {
-  "captured_at": "2026-12-31T19:49:30.812950+00:00",
+  "captured_at": "2027-01-01T06:52:31.307443+00:00",
   "source_ok": true,
   "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/news?limit=100",
   "articles": [
     {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
+      "published": "2027-01-01T06:26:49Z",
+      "headline": "Bengals pull off OT stunner against Ravens to clinch AFC North",
+      "description": "Cincinnati beats Baltimore and clinches the team's first playoff berth since 2022. Here's what we learned.\ufeff",
+      "url": "https://www.espn.com/nfl/story/_/id/50931670/2026-nfl-baltimore-ravens-cincinnati-bengals-week-17",
+      "image": "https://a.espncdn.com/photo/2027/0101/r1766165_608x342_16-9.jpg"
+    },
+    {
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
+      "published": "2027-01-01T04:56:20Z",
+      "headline": "Bengals beat Ravens in OT to clinch AFC North title",
+      "description": "Bengals beat Ravens in OT to clinch AFC North title",
+      "url": "https://www.espn.com/video/clip/_/id/50935551/bengals-beat-ravens-ot-clinch-afc-north-title",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2027/0101/43aab8e7-994a-4366-bfac-b8842e258cc3/43aab8e7-994a-4366-bfac-b8842e258cc3.jpg"
+    },
+    {
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
+      "published": "2027-01-01T05:10:33Z",
+      "headline": "Bengals clinch AFC North title with 37-30 victory over Ravens",
+      "description": "\u2014 Joe Burrow passed for 410 yards and four touchdowns, including an 8-yard score to Andrei Iosivas with 7:07 remaining in overtime, and the Cincinnati Bengals rallied for a 37-30 victory over the Baltimore Ravens Thursday night to clinch the AFC North...",
+      "url": "http://www.espn.com/nfl/recap?gameId=401873156",
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873156.png?templateId=espn.applewatch.awayhome.1"
+    },
+    {
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
+      "published": "2027-01-01T04:51:54Z",
+      "headline": "Week 17 TNF highlights: Bengals pull out OT win over Ravens",
+      "description": "Take a look back at the biggest plays and touchdowns from Thursday night's Cincinnati win against Baltimore.",
+      "url": "https://www.espn.com/nfl/story/_/id/50931762/nfl-thursday-night-football-ravens-bengals-week-17",
+      "image": "https://a.espncdn.com/photo/2027/0101/r1766147_576x324_16-9.jpg"
+    },
+    {
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
+      "published": "2027-01-01T04:53:18Z",
+      "headline": "Live tracking 2026 NFL playoff picture in Week 17: Bracket, seeds, draft order",
+      "description": "We're following the NFL playoff picture and tight races, plus the projected draft order. Which teams will make the postseason field?",
+      "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
+      "image": "https://a.espncdn.com/photo/2026/1217/nfl_playoffprobabilities_tt_1296x729.jpg"
+    },
+    {
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
+      "published": "2027-01-01T02:43:48Z",
+      "headline": "Bengals fans bring black-and-white tiger stripes to the stands against Ravens",
+      "description": "The Bengals brought their signature tiger stripes to the stands, debuting a black-and-white stadium look for their New Year's Eve showdown.",
+      "url": "https://www.espn.com/nfl/story/_/id/50933758/bengals-black-white-paycor-stadium-stripe",
+      "image": "https://a.espncdn.com/photo/2027/0101/r1766131_608x342_16-9.png"
+    },
+    {
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
+      "published": "2027-01-01T04:00:27Z",
+      "headline": "Seahawks' Byron Murphy II 'mad as hell' over Pro Bowl snub, vows to make foes pay",
+      "description": "Seahawks defensive tackle Byron Murphy II said he was \"mad as hell\" after being passed over for the Pro Bowl despite a career-high nine sacks.",
+      "url": "https://www.espn.com/nfl/story/_/id/50934281/seahawks-dt-byron-murphy-mad-hell-pro-bowl-snub",
+      "image": "https://a.espncdn.com/photo/2026/1010/r1728494_600x400_3-2.jpg"
+    },
+    {
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
+      "published": "2027-01-01T01:47:14Z",
+      "headline": "Fantasy football flex and superflex rankings for Week 17",
+      "description": "Deciding between a couple of closely-ranked players at different positions this week? Eric Karabell's ranks are here to help.",
+      "url": "https://www.espn.com/fantasy/football/story/_/id/50910582/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+      "image": "https://a.espncdn.com/photo/2026/1229/r1765279_1296x729_16-9.jpg"
+    },
+    {
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
+      "published": "2027-01-01T03:01:28Z",
+      "headline": "Sources: 49ers expected to be without Christian McCaffrey (kidney) vs. Eagles",
+      "description": "Sources told NFL Network's Ian Rapoport that Christian McCaffrey is expected to sit out Sunday's game against the Eagles.",
+      "url": "https://www.espn.com/nfl/story/_/id/50933338/sources-49ers-christian-mccaffrey-likely-vs-eagles",
+      "image": "https://a.espncdn.com/photo/2026/1116/r1746434_600x600_1-1.jpg"
+    },
+    {
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
+      "published": "2026-12-31T23:30:55Z",
+      "headline": "Dressed for the occasion: Joe Burrow leads best NFL arrivals of Week 17",
+      "description": "NFL players set the tone in Week 17 by arriving in style.",
+      "url": "https://www.espn.com/nfl/story/_/id/50932950/nfl-fashion-arrivals-week-17",
+      "image": "https://a.espncdn.com/photo/2026/1231/r1766105_608x342_16-9.png"
+    },
+    {
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
+      "published": "2026-12-31T23:01:34Z",
+      "headline": "Steelers' playoff hopes rest on rookie QB Drew Allar starting with trip to Tennessee",
+      "description": "\u2014 Pittsburgh coach Mike McCarthy is putting the Steelers' playoff hopes in the hands of a",
+      "url": "http://www.espn.com/nfl/preview?gameId=401873166",
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873166.png?templateId=espn.applewatch.awayhome.1"
+    },
+    {
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
+      "published": "2026-12-31T22:29:33Z",
+      "headline": "Packers don't know whether they'll remain in playoff hunt when they host Texans on Monday night",
+      "description": "\u2014 As they prepare for their Monday night matchup with the Houston Texans, the Green Bay Packers still have a remote chance of reaching the playoffs.",
+      "url": "http://www.espn.com/nfl/preview?gameId=401873171",
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873171.png?templateId=espn.applewatch.awayhome.1"
+    },
+    {
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
+      "published": "2026-12-31T23:12:11Z",
+      "headline": "Panthers' Chuba Hubbard unfazed by Pro Bowl snub, happy to use it as motivation",
+      "description": "Pro Bowl snub Chuba Hubbard said Thursday he wasn't fazed by the voting results.",
+      "url": "https://www.espn.com/nfl/story/_/id/50932646/panthers-chuba-hubbard-unfazed-pro-bowl-snub",
+      "image": "https://a.espncdn.com/photo/2026/1221/r1762929_2_600x600_1-1.jpg"
+    },
+    {
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
+      "published": "2026-12-31T23:22:03Z",
+      "headline": "Packers' Franklin hasn't heard from Monangai since reaching out",
+      "description": "Zaire Franklin said he reached out to Kyle Monangai shortly after last Friday's game to offer his best wishes and to explain his point of view on the highly scrutinized play where he grabbed the running back's leg.",
+      "url": "https://www.espn.com/nfl/story/_/id/50932518/packers-franklin-monangai-wellness-check",
+      "image": "https://a.espncdn.com/photo/2026/1231/r1766097_1296x729_16-9.jpg"
+    },
+    {
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
+      "published": "2026-12-31T23:24:17Z",
+      "headline": "Falcons' Za'Darius Smith on scraps with James Pearce Jr.: In his words",
+      "description": "The Falcons released Pearce, a former first-round pick, after incidents with Smith. Here is how Smith described what happened.",
+      "url": "https://www.espn.com/nfl/story/_/id/50932048/falcons-james-pearce-zadarius-smith-fights",
+      "image": "https://a.espncdn.com/photo/2026/1231/r1766087_2_1296x729_16-9.jpg"
+    },
+    {
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
+      "published": "2027-01-01T00:26:23Z",
+      "headline": "Cowboys' George Pickens says punctuality questions to be kept in-house",
+      "description": "George Pickens appreciates the support from Dak Prescott and Jerry Jones. But when asked about his relationship with Brian Schottenheimer, he said, \"Next question.\"",
+      "url": "https://www.espn.com/nfl/story/_/id/50932344/george-pickens-talks-punctuality-status-cowboys",
+      "image": "https://a.espncdn.com/photo/2026/1108/r1742981_600x600_1-1.jpg"
+    },
+    {
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
+      "published": "2026-12-31T21:43:34Z",
+      "headline": "Fernando Mendoza vs. Carson Beck reaches the NFL stage when the Raiders face the Cardinals",
+      "description": "\u2014 Thanks to his performance over the past few months, Fernando Mendoza certainly looks like he'll be the quarterback for the Las Vegas Raiders for a long time.",
+      "url": "http://www.espn.com/nfl/preview?gameId=401873168",
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873168.png?templateId=espn.applewatch.awayhome.1"
+    },
+    {
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
+      "published": "2027-01-01T02:33:15Z",
+      "headline": "NFL Week 17 uniforms: Bengals go all-white, Ravens counter with 'Darkness Falls'",
+      "description": "Here's a look at what each NFL team is wearing in Week 17, led by an alternate look from the Cincinnati Bengals.",
+      "url": "https://www.espn.com/nfl/story/_/id/50914016/nfl-week-17-uniforms",
+      "image": "https://a.espncdn.com/photo/2026/1230/16x9.jpg"
+    },
+    {
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
+      "published": "2026-12-31T21:40:48Z",
+      "headline": "Chiefs WR Worthy (shoulder) out vs. Chargers, missing first game of season",
+      "description": "For the first time this season, the Chiefs will be without receiver Xavier Worthy, who was listed Thursday as out for Saturday's game against the Los Angeles Chargers.",
+      "url": "https://www.espn.com/nfl/story/_/id/50931954/chiefs-wr-worthy-shoulder-chargers",
+      "image": "https://a.espncdn.com/photo/2026/1108/r1743175_1296x729_16-9.jpg"
+    },
+    {
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
+      "published": "2026-12-31T20:56:42Z",
+      "headline": "Spencer Rattler looks to keep Saints offense moving in rematch vs Falcons, who'll start Daniel Jones",
+      "description": "\u2014 The New Orleans Saints come to Atlanta on Sunday with a two-game winning streak that is a highlight of the team's sixth consecutive season out of the playoffs.",
+      "url": "http://www.espn.com/nfl/preview?gameId=401873164",
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873164.png?templateId=espn.applewatch.awayhome.1"
+    },
+    {
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
+      "published": "2026-12-31T20:42:33Z",
+      "headline": "Rams are still clinging to slim playoff hopes entering Sunday's game at Tampa Bay",
+      "description": "\u2014 The Los Angeles Rams are clinging to slim playoff hopes after starting the season as prohibitive favorites to win the Super Bowl.",
+      "url": "http://www.espn.com/nfl/preview?gameId=401873159",
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873159.png?templateId=espn.applewatch.awayhome.1"
+    },
+    {
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
+      "published": "2026-12-31T20:09:33Z",
+      "headline": "The 49ers pursue the NFC's No. 1 seed, while the Eagles play out the string of a losing season",
+      "description": "\u2014 The stakes when the Philadelphia Eagles and San Francisco 49ers have met in recent years couldn't have been much higher with two...",
+      "url": "http://www.espn.com/nfl/preview?gameId=401873170",
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873170.png?templateId=espn.applewatch.awayhome.1"
+    },
+    {
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
+      "published": "2026-12-31T21:24:52Z",
+      "headline": "Vikings, with glut of QBs, waive veteran Carson Wentz",
+      "description": "The Vikings waived veteran quarterback Carson Wentz, clearing a logjam of players at the position on their 53-man roster.",
+      "url": "https://www.espn.com/nfl/story/_/id/50931510/vikings-glut-qbs-waive-veteran-carson-wentz",
+      "image": "https://a.espncdn.com/photo/2026/1107/r1742710_1296x729_16-9.jpg"
+    },
+    {
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
       "published": "2026-12-31T19:42:33Z",
       "headline": "Jahmyr Gibbs-led Lions play Caleb Williams and the Bears for the NFC North title",
       "description": "\u2014 On one side, it's Jared Goff, Jahmyr Gibbs and the rolling Detroit Lions. On the other side, it's Caleb Williams, Jeffery Simmons and the loaded Chicago Bears.",
@@ -12,7 +196,7 @@
       "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873169.png?templateId=espn.applewatch.awayhome.1"
     },
     {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
       "published": "2026-12-31T19:35:49Z",
       "headline": "Jaxon Smith-Njigba chasing history as surging Seahawks look to clinch playoff spot against Panthers",
       "description": "\u2014 The surging Seattle Seahawks are chasing a playoff spot.",
@@ -20,7 +204,7 @@
       "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873167.png?templateId=espn.applewatch.awayhome.1"
     },
     {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
       "published": "2026-12-31T19:06:33Z",
       "headline": "Cousins returns to MetLife Stadium, but with Vikings this time and chasing playoff clincher vs. Jets",
       "description": "\u2014 The previous time Kirk Cousins faced the New York Jets, he was leading the Las Vegas Raiders to a...",
@@ -28,7 +212,7 @@
       "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873163.png?templateId=espn.applewatch.awayhome.1"
     },
     {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
       "published": "2026-12-31T19:00:34Z",
       "headline": "Broncos, Patriots meet in AFC championship game rematch with playoff positioning still up in the air",
       "description": "\u2014 The Denver Broncos ' visit to the New England Patriots on Sunday was always going to have meaning since it's a rematch of last season\u2019s AFC...",
@@ -36,7 +220,7 @@
       "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873157.png?templateId=espn.applewatch.awayhome.1"
     },
     {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
       "published": "2026-12-31T19:14:12Z",
       "headline": "One thing you need to do when setting your championship fantasy football lineup",
       "description": "Adam Rank catches you up on the vital information and insight before you make your toughest lineup decisions.",
@@ -44,7 +228,7 @@
       "image": "https://a.espncdn.com/photo/2026/1231/r1766032_1296x729_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
       "published": "2026-12-31T18:29:45Z",
       "headline": "The AFC's No. 1 seed is in Buffalo's grasp this weekend, and Bills can clinch with win at Dolphins",
       "description": "\u2014 If everything goes according to Josh Allen's plan, the Buffalo Bills will emerge from this weekend with the No. 1 seed in the AFC playoffs.",
@@ -52,7 +236,7 @@
       "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873161.png?templateId=espn.applewatch.awayhome.1"
     },
     {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
       "published": "2026-12-31T18:29:17Z",
       "headline": "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
       "description": "Build a winning DFS lineup with our DraftKings NFL Week 17 cheat sheet identifying the best stacks and values",
@@ -60,15 +244,15 @@
       "image": "https://a.espncdn.com/photo/2026/1231/r1766054_1296x729_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
-      "published": "2026-12-31T19:04:03Z",
-      "headline": "Sources: Falcons release Pearce after 2 fights with teammate Smith",
-      "description": "The Falcons have released defensive end James Pearce Jr. after he got into two fights with teammate Za'Darius Smith at the team's facility, sources told ESPN's Adam Schefter and NFL Network's Ian Rapoport.",
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
+      "published": "2027-01-01T02:00:27Z",
+      "headline": "Falcons release James Pearce after 2 fights with teammate Za'Darius Smith",
+      "description": "The Falcons have released defensive end James Pearce Jr. after he got into two fights with Za'Darius Smith at the team's facility.",
       "url": "https://www.espn.com/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate",
       "image": "https://a.espncdn.com/photo/2026/1231/r1766043_600x400_3-2.jpg"
     },
     {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
       "published": "2026-12-31T17:38:33Z",
       "headline": "Jameis Winston is back in charge for New York's playoff push as Giants visit Cowboys",
       "description": "\u2014 Jameis Winston's on-again, off-again time of leading the offense for the New York Giants is back on, and figures to stay that way for the final two...",
@@ -76,7 +260,7 @@
       "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873165.png?templateId=espn.applewatch.awayhome.1"
     },
     {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
       "published": "2026-12-31T17:27:36Z",
       "headline": "Jaguars host Commanders with playoff implications and a franchise first at stake",
       "description": "\u2014 The Jacksonville Jaguars have a chance to accomplish something they failed to do in their previous 31 seasons: finish undefeated at...",
@@ -84,7 +268,7 @@
       "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873160.png?templateId=espn.applewatch.awayhome.1"
     },
     {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
       "published": "2026-12-31T17:18:33Z",
       "headline": "No margin for error as the Browns need a win over the Colts and help to reach playoffs",
       "description": "\u2014 Denzel Ward knows the scenario for the Cleveland Browns if they want to keep their playoff hopes alive.",
@@ -92,7 +276,7 @@
       "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873162.png?templateId=espn.applewatch.awayhome.1"
     },
     {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
       "published": "2026-12-31T16:40:33Z",
       "headline": "Pressure on the Chargers as winless home season looms vs the playoff-seeking Chiefs",
       "description": "\u2014 The pressure is on the Los Angeles Chargers in their final home game of the season. Long out of the playoff picture, they'll be trying to avoid an...",
@@ -100,7 +284,7 @@
       "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873158.png?templateId=espn.applewatch.awayhome.1"
     },
     {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
       "published": "2026-12-31T16:21:26Z",
       "headline": "Why David Dennis Jr. wants to see Dak on another team besides Cowboys",
       "description": "Why David Dennis Jr. wants to see Dak on another team besides Cowboys",
@@ -108,7 +292,7 @@
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/ss_20261231_111423320_3812208/ss_20261231_111423320_3812208.jpg"
     },
     {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
       "published": "2026-12-31T16:15:28Z",
       "headline": "Why Gerald McCoy believes Chiefs are Bills 'biggest threat'",
       "description": "Why Gerald McCoy believes Chiefs are Bills 'biggest threat'",
@@ -116,7 +300,7 @@
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/ss_20261231_104625898_3812194659/ss_20261231_104625898_3812194659.jpg"
     },
     {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
       "published": "2026-12-31T17:21:17Z",
       "headline": "Source: Falcons' Pearce misses practice for violating team policies, out Sunday",
       "description": "Falcons defensive end James Pearce Jr. was held out of practice Wednesday for disciplinary reasons that are unrelated to his pending criminal case in Florida, a league source told ESPN.",
@@ -124,7 +308,7 @@
       "image": "https://a.espncdn.com/photo/2026/0311/r1626981_600x400_3-2.jpg"
     },
     {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
       "published": "2026-12-31T14:51:18Z",
       "headline": "Should the Eagles keep Nick Sirianni?",
       "description": "Should the Eagles keep Nick Sirianni?",
@@ -132,7 +316,7 @@
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/ss_20261231_093147166_3812157/ss_20261231_093147166_3812157.jpg"
     },
     {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
       "published": "2026-12-31T14:41:44Z",
       "headline": "Bengals RG Dalton Risner hospitalized after emergency surgery for knee infection",
       "description": "Bengals right guard Dalton Risner needed emergency surgery ahead of Thursday's game against the Ravens because of a left knee infection.",
@@ -140,7 +324,7 @@
       "image": "https://a.espncdn.com/photo/2026/0218/r1616976_600x400_3-2.jpg"
     },
     {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
       "published": "2026-12-31T15:48:21Z",
       "headline": "Get ready for Texans vs. Packers on Monday Night Football",
       "description": "Get ready for Texans vs. Packers on Monday Night Football",
@@ -148,7 +332,7 @@
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/dm_261231_TexansPackers/dm_261231_TexansPackers.jpg"
     },
     {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
       "published": "2026-12-31T14:14:25Z",
       "headline": "Mike Tomlin's Minecraft city, LeBron's hole-in-one and the top moments of 2026",
       "description": "We're revisiting the moments, milestones and trends that generated buzz across the sports world in 2026.",
@@ -156,15 +340,15 @@
       "image": "https://a.espncdn.com/photo/2026/0813/r1701114_1296x729_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
-      "published": "2026-12-31T18:31:24Z",
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
+      "published": "2027-01-01T02:15:28Z",
       "headline": "Fantasy playbook: Week 17's lineup locks and projected scores for each game",
       "description": "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
       "url": "https://www.espn.com/fantasy/football/story/_/id/50902429/fantasy-playbook-projections-lineup-locks-week-17-shadow",
       "image": "https://a.espncdn.com/photo/2026/1231/r1765996_576x324_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
       "published": "2026-12-31T14:09:23Z",
       "headline": "Do the Giants need to add a veteran QB to back up Jameis Winston?",
       "description": "Do the Giants need to add a veteran QB to back up Jameis Winston?",
@@ -172,7 +356,7 @@
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/ss_20261231_085554081_3812150/ss_20261231_085554081_3812150.jpg"
     },
     {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
       "published": "2026-12-31T15:18:39Z",
       "headline": "Best bets and top prop plays for Thursday's Ravens-Bengals game",
       "description": "Odds, analysis and recommended plays to help you bet Thursday night's game between the Ravens and Bengals.",
@@ -180,7 +364,7 @@
       "image": "https://a.espncdn.com/photo/2026/1230/r1765883_608x342_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
       "published": "2026-12-31T14:04:59Z",
       "headline": "Sources: Giants explored reunion with QB Jones, who opted to stay in Atlanta",
       "description": "The Giants explored a reunion with Daniel Jones earlier this week, and while the veteran quarterback nearly made the move, he opted to remain with the Falcons, sources told NFL Network.",
@@ -188,7 +372,7 @@
       "image": "https://a.espncdn.com/photo/2024/1113/r1414390_600x400_3-2.jpg"
     },
     {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
       "published": "2026-12-31T11:25:09Z",
       "headline": "Four players to start and three to sit in fantasy football championships",
       "description": "Matt Bowen looks at the players he's confident starting in fantasy championship games and who he's avoiding.",
@@ -196,7 +380,7 @@
       "image": "https://a.espncdn.com/photo/2026/1231/r1765897_608x342_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
       "published": "2026-12-31T11:20:44Z",
       "headline": "Ranking the 2026 NFL season's top 40 most important moments entering Week 17",
       "description": "As 2026 comes to a close, let's count down the most influential moments of the NFL season through Week 16 -- starting and ending with Thanksgiving games.",
@@ -204,7 +388,7 @@
       "image": "https://a.espncdn.com/photo/2026/1231/r1765793_608x342_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
       "published": "2026-12-31T11:59:48Z",
       "headline": "Broncos lead the NFL in missed tackles: Can they fix the issue before playoffs?",
       "description": "The Broncos have missed a lot of tackles this season, often in bunches. And tightening up there will be key for Denver's defense in the postseason.",
@@ -212,196 +396,12 @@
       "image": "https://a.espncdn.com/photo/2026/1231/r1765903_608x342_16-9.jpg"
     },
     {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
+      "captured_at": "2027-01-01T06:52:31.307443+00:00",
       "published": "2026-12-31T17:09:03Z",
       "headline": "Bengals can clinch AFC North, snap 3-year playoff drought",
       "description": "The Bengals are 10.5-point favorites to beat the Ravens and win the division, which is the first goal on their mission.",
       "url": "https://www.espn.com/nfl/story/_/id/50922447/bengals-afc-north-clinch-ravens",
       "image": "https://a.espncdn.com/photo/2026/1230/r1765805_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
-      "published": "2026-12-31T11:00:13Z",
-      "headline": "How Ravens' blown leads defied odds, decimated title mindset",
-      "description": "Baltimore was \"expecting something bad to happen\" throughout the season. A look at its historic second-half collapses in six plays.",
-      "url": "https://www.espn.com/nfl/story/_/id/50910943/baltimore-ravens-blown-leads-defied-odds-title-mindset",
-      "image": "https://a.espncdn.com/photo/2026/1229/nfl_ravens-key-losses_16x9.jpg"
-    },
-    {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
-      "published": "2026-12-31T05:05:37Z",
-      "headline": "How Caleb Williams' Pro Bowl nod could benefit Lions, complicate Bears' cap",
-      "description": "The Bears quarterback's Pro Bowl nod could have costly implications for Chicago's future salary cap -- just as Detroit fans had hoped.",
-      "url": "https://www.espn.com/nfl/story/_/id/50922344/detroit-lions-fans-vote-caleb-williams-pro-bowl",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765801_608x342_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
-      "published": "2026-12-31T03:29:31Z",
-      "headline": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
-      "description": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
-      "url": "https://www.espn.com/video/clip/_/id/50926177/dion-dawkins-says-being-selected-sixth-consecutive-pro-bowl-honor",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_222221627_3811840/ss_20261230_222221627_3811840.jpg"
-    },
-    {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
-      "published": "2026-12-31T03:42:50Z",
-      "headline": "2027 Pro Bowl contract incentives: Who will cash in?",
-      "description": "ESPN examined the contracts of every Pro Bowl player this season to determine the players who will benefit from being named to the initial roster.",
-      "url": "https://www.espn.com/nfl/story/_/id/50922319/2027-nfl-pro-bowl-contract-incentives-cash-in",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765837_608x342_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
-      "published": "2026-12-31T04:07:14Z",
-      "headline": "2027 Pro Bowl rosters for AFC, NFC: Which of the NFL's top players made it?",
-      "description": "One team had 10 selections while 7 didn't have any. Here are the picks, including one rookie, and one \"did you know\" nugget for each team.",
-      "url": "https://www.espn.com/nfl/story/_/id/50912722/2027-nfl-pro-bowl-rosters-afc-nfc-top-players",
-      "image": "https://a.espncdn.com/photo/2026/1228/nfl_probowl_rosters_5x2.jpg"
-    },
-    {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
-      "published": "2026-12-31T03:43:50Z",
-      "headline": "49ers lead NFL with 10 Pro Bowl picks; Panthers among seven teams shut out",
-      "description": "Nine of the 49ers' NFL-high 10 Pro Bowl selections were named NFC starters, while seven teams didn't have a player make the rosters, including the Panthers and Patriots.",
-      "url": "https://www.espn.com/nfl/story/_/id/50925986/49ers-lead-nfl-10-pro-bowl-picks-bengals-land-seven",
-      "image": "https://a.espncdn.com/photo/2025/1209/r1587400_600x400_3-2.jpg"
-    },
-    {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
-      "published": "2026-12-31T03:17:21Z",
-      "headline": "2027 Pro Bowl roster snubs: 16 NFL players who should, could or would be in",
-      "description": "Should Dak Prescott be a Pro Bowler? Do Sonny Styles, Khalil Shakir and Chuba Hubbard have cases? We picked all-star snubs after rosters were announced.",
-      "url": "https://www.espn.com/nfl/story/_/id/50915524/2027-nfl-pro-bowl-roster-snubs-misses-prescott-styles-hubbard",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765783_608x342_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
-      "published": "2026-12-31T02:33:11Z",
-      "headline": "Dak Prescott ends speculation about future: 'I'm a Cowboy'",
-      "description": "Cowboys quarterback Dak Prescott ended any speculation about where he wants to spend his future by telling the Dallas Morning News that he isn't leaving Dallas.",
-      "url": "https://www.espn.com/nfl/story/_/id/50925593/cowboy",
-      "image": "https://a.espncdn.com/photo/2026/1221/r1762692_600x400_3-2.jpg"
-    },
-    {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
-      "published": "2026-12-31T04:02:57Z",
-      "headline": "Giants' John Harbaugh: No tension with Cam Skattebo, who will be used 'a ton'",
-      "description": "Cam Skattebo will be the Giants' starting running back Sunday despite comments he made to coach John Harbaugh on the sideline vs. the Lions.",
-      "url": "https://www.espn.com/nfl/story/_/id/50924807/giants-john-harbaugh-says-no-tension-cam-skattebo",
-      "image": "https://a.espncdn.com/photo/2026/1231/r1765902_600x600_1-1.jpg"
-    },
-    {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
-      "published": "2026-12-31T00:53:18Z",
-      "headline": "Lions' Jahmyr Gibbs (hip) off injury report, on track for showdown with Bears",
-      "description": "Lions RB Jahmyr Gibbs, who said he had a \"little bone bruise\" on his hip, is on track to play in Sunday's NFC North title showdown with the Bears.",
-      "url": "https://www.espn.com/nfl/story/_/id/50924521/lions-jahmyr-gibbs-track-nfc-north-showdown-vs-bears",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761370_600x400_3-2.jpg"
-    },
-    {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
-      "published": "2026-12-30T23:53:42Z",
-      "headline": "Zach Ertz disappointed not to set Eagles record at home, frustrated with role",
-      "description": "Tight end Zach Ertz on Wednesday expressed disappointment about not getting the chance to break the Eagles receptions record at home last week.",
-      "url": "https://www.espn.com/nfl/story/_/id/50923870/zach-ertz-disappointed-not-set-eagles-record-home",
-      "image": "https://a.espncdn.com/photo/2026/1225/r1764071_600x600_1-1.jpg"
-    },
-    {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
-      "published": "2026-12-30T22:57:40Z",
-      "headline": "Saints QB Tyler Shough placed on IR, to remain starter in '27, says Kellen Moore",
-      "description": "The Saints placed QB Tyler Shough on injured reserve Wednesday, ending his season, but head coach Kellen Moore says Shough will remain the team's starter in 2027.",
-      "url": "https://www.espn.com/nfl/story/_/id/50923654/saints-qb-shough-placed-ir-remain-starter-2027",
-      "image": "https://a.espncdn.com/photo/2026/1129/r1753167_600x400_3-2.jpg"
-    },
-    {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
-      "published": "2026-12-30T21:57:22Z",
-      "headline": "Mike LaFleur backs Monti Ossenfort, but not surprised by Cardinals firing GM",
-      "description": "Mike LaFleur said he wasn't surprised when Cardinals GM Monti Ossenfort was fired.",
-      "url": "https://www.espn.com/nfl/story/_/id/50923172/mike-lafleur-unsurprised-cards-firing-gm-monti-ossenfort",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765832_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
-      "published": "2026-12-31T14:14:18Z",
-      "headline": "The biggest sports moments of 2026",
-      "description": "The biggest sports moments of 2026",
-      "url": "https://www.espn.com/video/clip/_/id/50923168/the-biggest-sports-moments-2026",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_164542096_3811120/ss_20261230_164542096_3811120.jpg"
-    },
-    {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
-      "published": "2026-12-30T22:35:37Z",
-      "headline": "Panthers' Ickey Ekwonu to make season debut at left guard",
-      "description": "Longtime Panthers left tackle Ickey Ekwonu will make his 2026 regular-season debut at a new position against the Seahawks on Sunday.",
-      "url": "https://www.espn.com/nfl/story/_/id/50923143/panthers-ickey-ekwonu-make-season-debut-left-guard",
-      "image": "https://a.espncdn.com/photo/2025/0827/r1537603_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
-      "published": "2026-12-30T23:47:53Z",
-      "headline": "Cowboys WR George Pickens fined $100K for violating NFL's media policy",
-      "description": "The NFL has fined Cowboys wide receiver George Pickens $100,000 for failing to adhere to the league's media policy.",
-      "url": "https://www.espn.com/nfl/story/_/id/50922942/cowboys-wr-pickens-fined-100k-violating-nfl-media-policy",
-      "image": "https://a.espncdn.com/photo/2026/1108/r1742981_600x400_3-2.jpg"
-    },
-    {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
-      "published": "2026-12-30T21:23:03Z",
-      "headline": "Rams' Stetson Bennett suspended by NFL for two games for PED policy violation",
-      "description": "Rams quarterback Stetson Bennett IV has been suspended for the final two games of the season for violating the NFL's performance-enhancing substances policy.",
-      "url": "https://www.espn.com/nfl/story/_/id/50922646/rams-qb-stetson-bennett-suspended-two-games-nfl",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765806_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
-      "published": "2026-12-30T21:43:20Z",
-      "headline": "2027 NFL Pro Bowl: Where to watch roster selection show",
-      "description": "The NFL is set to unveil the selections for this season's Pro Bowl team.",
-      "url": "https://www.espn.com/nfl/story/_/id/50921870/2027-nfl-pro-bowl-where-watch-roster-selection-show",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/ss_20261228_213446933_38089661307/ss_20261228_213446933_38089661307.jpg"
-    },
-    {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
-      "published": "2026-12-30T20:45:46Z",
-      "headline": "Should Jets start Cade Klubnik if Geno Smith is healthy?",
-      "description": "Should Jets start Cade Klubnik if Geno Smith is healthy?",
-      "url": "https://www.espn.com/video/clip/_/id/50922378/should-jets-start-cade-klubnik-geno-smith-healthy",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_153718871_3811022/ss_20261230_153718871_3811022.jpg"
-    },
-    {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
-      "published": "2026-12-30T20:33:16Z",
-      "headline": "Packers' Zaire Franklin fined by NFL, not suspended for Kyle Monangai leg grab",
-      "description": "The NFL has fined Zaire Franklin but will not suspend the Packers LB for grabbing the leg of Bears RB Kyle Monangai on Christmas Day.",
-      "url": "https://www.espn.com/nfl/story/_/id/50922210/zaire-franklin-fined-not-suspended-kyle-monangai-grab",
-      "image": "https://a.espncdn.com/photo/2026/1228/r1765087_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
-      "published": "2026-12-31T02:30:32Z",
-      "headline": "A New Year's Eve AFC North clincher on the line as the Bengals host the Ravens",
-      "description": "Everything is set up for the Bengals to make it one of the best New Year's Eve celebrations in the city of Cincinnati's history on Thursday night.",
-      "url": "http://www.espn.com/nfl/preview?gameId=401873156",
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873156.png?templateId=espn.applewatch.awayhome.1"
-    },
-    {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
-      "published": "2026-12-30T20:48:02Z",
-      "headline": "Bengals RB Chase Brown set to return for potential AFC North clincher vs. Ravens",
-      "description": "Bengals running back Chase Brown doesn't have an injury status for Thursday night's game against the Ravens and is set to return.",
-      "url": "https://www.espn.com/nfl/story/_/id/50922126/bengals-rb-chase-brown-set-return-vs-ravens",
-      "image": "https://a.espncdn.com/photo/2026/1222/r1763386_1296x729_16-9.jpg"
-    },
-    {
-      "captured_at": "2026-12-31T19:49:30.812950+00:00",
-      "published": "2026-12-31T03:14:08Z",
-      "headline": "Keys to the Jaguars' playoff run: Lawrence-Washington bond, pass rush, Cam Little",
-      "description": "With two weeks until the playoffs, Jacksonville has time to focus on three areas that can make a difference in January.",
-      "url": "https://www.espn.com/nfl/story/_/id/50921516/jaguars-key-playoffs-lawrence-washington-hines-allen",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765727_608x342_16-9.jpg"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T19:49:30.812950+00:00",
+  "checked_at": "2027-01-01T06:52:31.307443+00:00",
   "source_ok": true,
   "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/news?limit=100",
   "error": null,
